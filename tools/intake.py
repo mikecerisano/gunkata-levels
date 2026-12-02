@@ -466,6 +466,14 @@ def describe_level(manifest, folder):
                      + (f' (the music starts {hint:g} s in)' if number(hint) and hint else ''))
     else:
         lines.append('- Link to the recording: none')
+    backups = [entry for entry in manifest.get('backup_sources') or () if isinstance(entry, dict)] \
+        if isinstance(manifest.get('backup_sources'), list) else []
+    for number_, backup in enumerate(backups[:5], 1):
+        hint = backup.get('start_offset_hint')
+        lines.append(f"- Backup link {number_}: {code(backup.get('url'), 300)}"
+                     + (f' (the music starts {hint:g} s in)' if number(hint) and hint else ''))
+    if isinstance(manifest.get('release'), str) and manifest['release'].strip():
+        lines.append(f"- Release: {text(manifest['release'], 200)}")
     tags = [tag for tag in manifest.get('tags') or () if isinstance(tag, str)] if isinstance(manifest.get('tags'), list) else []
     lines.append(f"- Tags: {', '.join(text(tag, 30) for tag in tags[:8]) or 'none'}")
     if manifest.get('description'):

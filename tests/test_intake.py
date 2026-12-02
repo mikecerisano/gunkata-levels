@@ -300,6 +300,23 @@ class EscapeTests(unittest.TestCase):
         self.assertNotIn('\u202e', escaped)
         self.assertTrue(len(intake.text('x' * 500, 100)) <= 100)
 
+    def test_backup_links_and_the_release_are_shown(self):
+        manifest = {'title': 'T', 'song': {'title': 'S', 'artist': 'A'}, 'duration_seconds': 60,
+                    'source': {'kind': 'link', 'url': 'https://example.org/a'},
+                    'backup_sources': [{'kind': 'link', 'url': 'https://example.org/b'},
+                                       {'kind': 'link', 'url': 'https://example.net/c', 'start_offset_hint': 2.5}, 'junk'],
+                    'release': 'Album version'}
+        lines = '\n'.join(intake.describe_level(manifest, None))
+        self.assertIn('- Backup link 1: ` https://example.org/b `', lines)
+        self.assertIn('- Backup link 2: ` https://example.net/c ` (the music starts 2.5 s in)', lines)
+        self.assertNotIn('Backup link 3', lines)
+        self.assertIn('- Release: Album version', lines)
+        manifest.pop('backup_sources')
+        manifest['release'] = 7
+        lines = '\n'.join(intake.describe_level(manifest, None))
+        self.assertNotIn('Backup', lines)
+        self.assertNotIn('Release', lines)
+
     def test_code_spans_hold_any_text(self):
         self.assertEqual(intake.code('a`b``c'), '``` a`b``c ```')
         self.assertEqual(intake.code('line\none'), '` line one `')

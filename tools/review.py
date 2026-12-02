@@ -248,6 +248,23 @@ def say_packs(pack):
               'page adds the pack to your game file first (a rebuild and a 1.5 GB copy to the headset: one to two minutes).')
 
 
+def say_links(pack):
+    """The links to the charted recording the level gives: its own, then its backup links (other uploads of the same
+    recording, for players the first does not play for). The app uses one only when its audio matches the level."""
+    try:
+        manifest = json.loads((pack / 'manifest.json').read_text(encoding='utf-8'))
+    except (OSError, ValueError):
+        return
+    source = manifest.get('source') if isinstance(manifest.get('source'), dict) else None
+    print(f"Link to the recording: {source.get('url') if source else 'none'}")
+    backups = manifest.get('backup_sources') if isinstance(manifest.get('backup_sources'), list) else []
+    for number, backup in enumerate(backups, 1):
+        if isinstance(backup, dict):
+            print(f"  backup link {number}: {backup.get('url')}")
+    if isinstance(manifest.get('release'), str) and manifest['release'].strip():
+        print(f"  release: {manifest['release'].strip()}")
+
+
 def review_folder(root, number):
     found = sorted(path for path in (root / 'review').glob(f'{int(number)}-*') if (path / 'review.json').is_file())
     if not found:
@@ -330,6 +347,7 @@ def cmd_fetch(args):
     print(f"Submission #{args.number} by {record['author'] or '?'}: {record['title']}")
     print(f'Unpacked to {pack}')
     say_packs(pack)
+    say_links(pack)
     say_validation(share, report)
     if report['ok']:
         print('It passes every check. Now play it: open the Gunkata app, turn on "Maintainer" in Settings, choose '

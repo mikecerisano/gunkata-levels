@@ -51,6 +51,12 @@ body:
     validations:
       required: true
   - type: textarea
+    id: backup_urls
+    attributes:
+      label: Backup links
+      description: Optional, up to five, one per line. Other uploads of the same recording, tried in order when the first link does not play in a player's country or is taken down. A copy is used only when it matches the level's fingerprint.
+      placeholder: https://
+  - type: textarea
     id: description
     attributes:
       label: Description

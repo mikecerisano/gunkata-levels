@@ -30,7 +30,7 @@ permissions: {}
 
 env:
   GUNKATA_REPOSITORY: GunkataMod/gunkata
-  GUNKATA_REF: 0f72ff2dcc78d7a29ae0ced2836e7889f7a1a464              # PLACEHOLDER: a full commit hash
+  GUNKATA_REF: 91e4fc1e0dc7e81a40f9cb5d7d0c75b8e3df9610              # PLACEHOLDER: a full commit hash
 
 jobs:
   decide:
