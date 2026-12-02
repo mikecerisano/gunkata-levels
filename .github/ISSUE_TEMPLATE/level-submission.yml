@@ -9,6 +9,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        **Gunkata has moved to GunkataMod.** New submissions belong on [GunkataMod/gunkata-levels](https://github.com/GunkataMod/gunkata-levels/issues/new?template=level-submission.yml). This form still works for Gunkata 0.3.1 and earlier, which open it: the automatic check runs here as before and the maintainer answers. Updating the app to 0.4.0 sends your next submission to the new address.
+
         Thank you. Make the submission file with the Gunkata app (Submit a level) or by hand as [CONTRIBUTING.md](https://github.com/GunkataMod/gunkata-levels/blob/main/CONTRIBUTING.md) describes, then attach it in the **Submission file** box near the bottom of this form.
 
         After you press **Create**: within a few minutes an automatic check comments on the issue whether the file passes, and labels it `ready-to-play` or `needs-fixes`. To fix a problem, make the file again and edit the issue to attach the new file: the check runs again. Then the maintainer plays the level on a headset, and either adds it to the library or closes the issue with the reason, so an answer can take a while. GitHub emails you when anything happens here.
