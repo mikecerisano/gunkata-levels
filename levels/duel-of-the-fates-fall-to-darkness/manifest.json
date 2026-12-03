@@ -2,7 +2,9 @@
  "format": 4,
  "slug": "duel-of-the-fates-fall-to-darkness",
  "title": "Duel of the Fates - Fall to Darkness",
- "version": "1.0.0",
+ "version": "2.0.0",
+ "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: each duel has its own rhythm taken from the drums, the choir sections are held leans with a droid inside them, and droids stand waiting on the tiers.",
+ "updated": "2026-12-05",
  "description": "A reactor of laser gates, a city under the sea, a works over rivers of lava, and the helmet at the end. To play it in Jedi mode: turn on Brawler, pick the Laser Sword, and turn on Deflector.",
  "song": {
   "title": "Duel Of The Fates",
@@ -43,10 +45,10 @@
   "Normal"
  ],
  "workout": {
-  "squats_per_minute": 2.7,
-  "leans_per_minute": 14.9,
-  "strikes_per_minute": 22.4,
-  "intensity": 42.7
+  "squats_per_minute": 3.0,
+  "leans_per_minute": 17.9,
+  "strikes_per_minute": 13.3,
+  "intensity": 37.2
  },
  "audio": {
   "file": "song.ogg",
@@ -94,27 +96,30 @@
   "__DefaultEnemySequence",
   "__DefaultShieldRun",
   "__RobotLand",
+  "BeatSpawn_Run_Shoot_Stop",
   "BeatSpawn_Stationary",
   "BeatSpawn_Stationary_Early",
-  "Gallop_Forward_BeatShoot",
-  "Run_BeatShoot_Stop"
+  "BeatSpawn_Stationary_NoFire",
+  "Run Forward_Shoot",
+  "Stationary_Early",
+  "Walk_Shoot_Stop"
  ],
  "counts": {
-  "prop_models": 221,
-  "model_triangles": 90182,
-  "placed_triangles": 286386,
+  "prop_models": 229,
+  "model_triangles": 90776,
+  "placed_triangles": 298138,
   "ground_triangles": 172,
   "enemies": {
-   "Normal": 209
+   "Normal": 247
   },
   "obstacles": {
-   "Normal": 74
+   "Normal": 105
   }
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "5ca7fe50d4c3526621780e94b349b6a10f9c9e64535239c2531acfeb0f4328df",
-  "level_bytes": 1225353,
+  "level_sha256": "0877a727d897e9ae90d568fd2e7ba06f7bd0ab10276ce32da1f30501088eb0a2",
+  "level_bytes": 1219135,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",

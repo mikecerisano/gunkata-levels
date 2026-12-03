@@ -11,7 +11,7 @@
    "path": "clash-sunken-city/",
    "manifest": "clash-sunken-city/manifest.json",
    "title": "Clash - Sunken City",
-   "version": "1.0.0",
+   "version": "2.0.0",
    "description": "Down past a bronze giant into a sunken art-deco city: neon halls, a diving-suit guardian, and a giant rising from the core as the dome gives way.",
    "song": {
     "title": "Clash",
@@ -28,6 +28,8 @@
      "url": "https://www.youtube.com/watch?v=28AEzE2ct0c"
     }
    ],
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: the shooting swings with the band, punch runs alternate with bomb barrages in the finale, and it ends on a bomb a beat before the giant arrives.",
+   "updated": "2026-12-05",
    "tags": [
     "underwater",
     "art-deco"
@@ -35,9 +37,9 @@
    "added": "2026-12-02",
    "workout": {
     "squats_per_minute": 6.0,
-    "leans_per_minute": 14.1,
-    "strikes_per_minute": 19.6,
-    "intensity": 45.7
+    "leans_per_minute": 11.5,
+    "strikes_per_minute": 12.6,
+    "intensity": 36.1
    },
    "page": "index.html#clash-sunken-city",
    "audio_included": false,
@@ -71,26 +73,30 @@
     "__DefaultEnemySequence",
     "__DefaultShieldRun",
     "__RobotLand",
+    "BeatSpawn_Run_Shoot_Stop",
     "BeatSpawn_Stationary",
-    "BeatSpawn_Stationary_AimOnly",
+    "BeatSpawn_Stationary_Early",
     "BeatSpawn_Stationary_NoFire",
-    "Gallop_Forward_NoShoot"
+    "Gallop_Forward_NoShoot",
+    "Run_Shoot_Stop",
+    "Stationary_Early",
+    "Walk_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 385,
-    "model_triangles": 248290,
-    "placed_triangles": 415866,
+    "prop_models": 377,
+    "model_triangles": 240062,
+    "placed_triangles": 405550,
     "ground_triangles": 196,
     "enemies": {
-     "Normal": 273
+     "Normal": 267
     },
     "obstacles": {
-     "Normal": 77
+     "Normal": 71
     }
    },
    "level": "clash-sunken-city/level.gunkata.zip",
-   "level_sha256": "22b0f210ff027fecbaf3604f9b4cd7f13cab8df0bb39beb5ee0b3ac48ce67ac2",
-   "level_bytes": 3552303,
+   "level_sha256": "9150b3caeb213035173d310b0c5b0c832af26ba18ce28b0d21477569229773fc",
+   "level_bytes": 3438712,
    "cover": "clash-sunken-city/cover.png",
    "poster": "clash-sunken-city/poster.jpg",
    "previews": [
@@ -98,8 +104,8 @@
     "clash-sunken-city/preview-2.png",
     "clash-sunken-city/preview-3.png"
    ],
-   "enemies_per_minute": 71.5,
-   "moves_per_minute": 20.1,
+   "enemies_per_minute": 69.9,
+   "moves_per_minute": 17.5,
    "intensity_band": "high",
    "packs": [
     {
@@ -131,7 +137,7 @@
    "path": "derezzed-grid-pursuit/",
    "manifest": "derezzed-grid-pursuit/manifest.json",
    "title": "Derezzed - Grid Pursuit",
-   "version": "2.0.0",
+   "version": "3.0.0",
    "description": "Race rival light cycles and outrun the fall of the city's relay carrier.",
    "song": {
     "title": "Derezzed",
@@ -152,16 +158,18 @@
      "url": "https://www.youtube.com/watch?v=M4dUiBfMQVU"
     }
    ],
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: enemies arrive in pods of light on the bass, the drop is a five-enemy volley, and the level ends on a lean round the falling deck plate.",
+   "updated": "2026-12-05",
    "tags": [
     "neon-grid",
     "chase"
    ],
    "added": "2026-11-29",
    "workout": {
-    "squats_per_minute": 4.6,
-    "leans_per_minute": 28.0,
-    "strikes_per_minute": 9.7,
-    "intensity": 46.9
+    "squats_per_minute": 10.3,
+    "leans_per_minute": 17.1,
+    "strikes_per_minute": 7.4,
+    "intensity": 45.1
    },
    "page": "index.html#derezzed-grid-pursuit",
    "audio_included": false,
@@ -187,26 +195,30 @@
     "__DefaultEnemySequence",
     "__DefaultShieldRun",
     "__RobotLand",
+    "BeatSpawn_Run_Shoot_Stop",
     "BeatSpawn_Stationary",
+    "BeatSpawn_Stationary_Early",
+    "BeatSpawn_Stationary_NoFire",
     "Gallop_Forward_BeatShoot",
-    "Run Forward_Shoot",
-    "Run_Shoot_Stop"
+    "Run_Shoot_Stop",
+    "Stationary_Early",
+    "Walk_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 149,
-    "model_triangles": 28944,
-    "placed_triangles": 47376,
+    "prop_models": 154,
+    "model_triangles": 30964,
+    "placed_triangles": 49936,
     "ground_triangles": 96,
     "enemies": {
-     "Normal": 100
+     "Normal": 122
     },
     "obstacles": {
-     "Normal": 61
+     "Normal": 56
     }
    },
    "level": "derezzed-grid-pursuit/level.gunkata.zip",
-   "level_sha256": "c3f4e29ca941c593aca765fcb8ddad0d29a074eccae498fb4b81f7bcdb015677",
-   "level_bytes": 359603,
+   "level_sha256": "d4f95e05421a0424d6861d0edcc549a04d53aca7e20c1b8d490d6f1011c61b9f",
+   "level_bytes": 377221,
    "cover": "derezzed-grid-pursuit/cover.png",
    "poster": "derezzed-grid-pursuit/poster.jpg",
    "previews": [
@@ -214,8 +226,8 @@
     "derezzed-grid-pursuit/preview-2.png",
     "derezzed-grid-pursuit/preview-3.png"
    ],
-   "enemies_per_minute": 57.1,
-   "moves_per_minute": 32.6,
+   "enemies_per_minute": 69.7,
+   "moves_per_minute": 27.4,
    "intensity_band": "high"
   },
   {
@@ -223,7 +235,7 @@
    "path": "duel-of-the-fates-fall-to-darkness/",
    "manifest": "duel-of-the-fates-fall-to-darkness/manifest.json",
    "title": "Duel of the Fates - Fall to Darkness",
-   "version": "1.0.0",
+   "version": "2.0.0",
    "description": "A reactor of laser gates, a city under the sea, a works over rivers of lava, and the helmet at the end. To play it in Jedi mode: turn on Brawler, pick the Laser Sword, and turn on Deflector.",
    "song": {
     "title": "Duel Of The Fates",
@@ -248,6 +260,8 @@
      "url": "https://www.youtube.com/watch?v=I5vxm4GE3mw"
     }
    ],
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: each duel has its own rhythm taken from the drums, the choir sections are held leans with a droid inside them, and droids stand waiting on the tiers.",
+   "updated": "2026-12-05",
    "tags": [
     "sci-fi",
     "lava",
@@ -255,10 +269,10 @@
    ],
    "added": "2026-12-02",
    "workout": {
-    "squats_per_minute": 2.7,
-    "leans_per_minute": 14.9,
-    "strikes_per_minute": 22.4,
-    "intensity": 42.7
+    "squats_per_minute": 3.0,
+    "leans_per_minute": 17.9,
+    "strikes_per_minute": 13.3,
+    "intensity": 37.2
    },
    "page": "index.html#duel-of-the-fates-fall-to-darkness",
    "audio_included": false,
@@ -284,26 +298,29 @@
     "__DefaultEnemySequence",
     "__DefaultShieldRun",
     "__RobotLand",
+    "BeatSpawn_Run_Shoot_Stop",
     "BeatSpawn_Stationary",
     "BeatSpawn_Stationary_Early",
-    "Gallop_Forward_BeatShoot",
-    "Run_BeatShoot_Stop"
+    "BeatSpawn_Stationary_NoFire",
+    "Run Forward_Shoot",
+    "Stationary_Early",
+    "Walk_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 221,
-    "model_triangles": 90182,
-    "placed_triangles": 286386,
+    "prop_models": 229,
+    "model_triangles": 90776,
+    "placed_triangles": 298138,
     "ground_triangles": 172,
     "enemies": {
-     "Normal": 209
+     "Normal": 247
     },
     "obstacles": {
-     "Normal": 74
+     "Normal": 105
     }
    },
    "level": "duel-of-the-fates-fall-to-darkness/level.gunkata.zip",
-   "level_sha256": "5ca7fe50d4c3526621780e94b349b6a10f9c9e64535239c2531acfeb0f4328df",
-   "level_bytes": 1225353,
+   "level_sha256": "0877a727d897e9ae90d568fd2e7ba06f7bd0ab10276ce32da1f30501088eb0a2",
+   "level_bytes": 1219135,
    "cover": "duel-of-the-fates-fall-to-darkness/cover.png",
    "poster": "duel-of-the-fates-fall-to-darkness/poster.jpg",
    "previews": [
@@ -311,9 +328,9 @@
     "duel-of-the-fates-fall-to-darkness/preview-2.png",
     "duel-of-the-fates-fall-to-darkness/preview-3.png"
    ],
-   "enemies_per_minute": 63.4,
-   "moves_per_minute": 17.6,
-   "intensity_band": "moderate",
+   "enemies_per_minute": 74.9,
+   "moves_per_minute": 20.9,
+   "intensity_band": "high",
    "packs": [
     {
      "id": "duelfates.automatons",
@@ -340,7 +357,7 @@
    "path": "for-the-emperor-scrap-basilica/",
    "manifest": "for-the-emperor-scrap-basilica/manifest.json",
    "title": "For The Emperor - Scrap Basilica",
-   "version": "2.0.0",
+   "version": "3.0.0",
    "description": "Fight through a trench siege under a striding war machine, as a gunship comes down over the breach.",
    "song": {
     "title": "For The Emperor",
@@ -361,16 +378,18 @@
      "url": "https://www.youtube.com/watch?v=2XEaYxfw9Qk"
     }
    ],
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: a calmer opening, walls of four and five knights on the big downbeats, and the loudest chorus is now the gun's peak.",
+   "updated": "2026-12-05",
    "tags": [
     "gothic",
     "siege"
    ],
    "added": "2026-11-29",
    "workout": {
-    "squats_per_minute": 5.9,
-    "leans_per_minute": 14.6,
-    "strikes_per_minute": 17.4,
-    "intensity": 43.8
+    "squats_per_minute": 4.2,
+    "leans_per_minute": 12.9,
+    "strikes_per_minute": 10.1,
+    "intensity": 31.4
    },
    "page": "index.html#for-the-emperor-scrap-basilica",
    "audio_included": false,
@@ -395,29 +414,33 @@
    "sequences": [
     "__DefaultEnemySequence",
     "__DefaultShieldRun",
+    "__RobotLand",
     "BeatSpawn_Stationary",
+    "BeatSpawn_Stationary_Early",
+    "BeatSpawn_Stationary_NoFire",
     "Gallop_Forward_BeatShoot",
     "Gallop_Forward_NoShoot",
     "Gallop_Forward_ShootEarly",
     "Run Forward_Shoot",
     "Run_Shoot_Stop",
+    "Stationary_Early",
     "Walk_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 128,
-    "model_triangles": 84499,
-    "placed_triangles": 182580,
+    "prop_models": 143,
+    "model_triangles": 94743,
+    "placed_triangles": 187552,
     "ground_triangles": 216,
     "enemies": {
-     "Normal": 322
+     "Normal": 320
     },
     "obstacles": {
-     "Normal": 93
+     "Normal": 75
     }
    },
    "level": "for-the-emperor-scrap-basilica/level.gunkata.zip",
-   "level_sha256": "2e40113a652d96cd00918edeeba91160aec5a5ea112dfd7d8964421e960dba6c",
-   "level_bytes": 1229773,
+   "level_sha256": "27e3f8e6d18ca85e7de231e43c7fe5aab23827a9b0655f5a76de08867cf1a33a",
+   "level_bytes": 1370742,
    "cover": "for-the-emperor-scrap-basilica/cover.png",
    "poster": "for-the-emperor-scrap-basilica/poster.jpg",
    "previews": [
@@ -425,8 +448,8 @@
     "for-the-emperor-scrap-basilica/preview-2.png",
     "for-the-emperor-scrap-basilica/preview-3.png"
    ],
-   "enemies_per_minute": 75.7,
-   "moves_per_minute": 20.5,
+   "enemies_per_minute": 75.3,
+   "moves_per_minute": 17.1,
    "intensity_band": "high"
   },
   {
@@ -434,7 +457,7 @@
    "path": "genesis-hotel-after-hours/",
    "manifest": "genesis-hotel-after-hours/manifest.json",
    "title": "Genesis - Hotel After Hours",
-   "version": "2.0.0",
+   "version": "3.0.0",
    "description": "Cross the ballroom and fight through the service corridors to the getaway car.",
    "song": {
     "title": "Genesis",
@@ -459,16 +482,18 @@
      "url": "https://www.youtube.com/watch?v=y6iHYTjEyKU"
     }
    ],
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: shots follow the funk bass, punches land on the drummer's fills in short runs, and the lobby opens with guards standing on the balconies.",
+   "updated": "2026-12-05",
    "tags": [
     "hotel",
     "heist"
    ],
    "added": "2026-11-29",
    "workout": {
-    "squats_per_minute": 2.0,
-    "leans_per_minute": 15.1,
-    "strikes_per_minute": 21.4,
-    "intensity": 40.5
+    "squats_per_minute": 2.6,
+    "leans_per_minute": 11.2,
+    "strikes_per_minute": 13.8,
+    "intensity": 30.2
    },
    "page": "index.html#genesis-hotel-after-hours",
    "audio_included": false,
@@ -493,27 +518,29 @@
     "__DefaultEnemySequence",
     "__DefaultShieldRun",
     "__RobotLand",
+    "BeatSpawn_Run_Shoot_Stop",
     "BeatSpawn_Stationary",
-    "Run Forward_Shoot",
+    "BeatSpawn_Stationary_Early",
+    "BeatSpawn_Stationary_NoFire",
     "Run_BeatShoot_Stop",
     "Stationary_Early",
     "Walk_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 155,
-    "model_triangles": 34598,
-    "placed_triangles": 168212,
+    "prop_models": 153,
+    "model_triangles": 34194,
+    "placed_triangles": 173608,
     "ground_triangles": 392,
     "enemies": {
-     "Normal": 254
+     "Normal": 279
     },
     "obstacles": {
-     "Normal": 67
+     "Normal": 58
     }
    },
    "level": "genesis-hotel-after-hours/level.gunkata.zip",
-   "level_sha256": "400804824c3b0860ebfff911c70ad23010e68f2192d8ea1b393f2e1907938a1b",
-   "level_bytes": 398104,
+   "level_sha256": "98c10de3a7f7893ad68b6cd91698d397da18d87d5e1eb7d8cfec24e25513eeb6",
+   "level_bytes": 396458,
    "cover": "genesis-hotel-after-hours/cover.png",
    "poster": "genesis-hotel-after-hours/poster.jpg",
    "previews": [
@@ -521,8 +548,8 @@
     "genesis-hotel-after-hours/preview-2.png",
     "genesis-hotel-after-hours/preview-3.png"
    ],
-   "enemies_per_minute": 64.8,
-   "moves_per_minute": 17.1,
+   "enemies_per_minute": 71.2,
+   "moves_per_minute": 13.8,
    "intensity_band": "high"
   },
   {
@@ -530,7 +557,7 @@
    "path": "halo-theme-ring-assault/",
    "manifest": "halo-theme-ring-assault/manifest.json",
    "title": "Halo Theme - Ring Assault",
-   "version": "2.0.0",
+   "version": "3.0.0",
    "description": "Under the ring: a beach of wrecked lifeboats, a landing zone, a vault and its bridge of light, and a walker in the snow.",
    "song": {
     "title": "Halo Theme (Drum & Bass Version)",
@@ -547,6 +574,8 @@
      "url": "https://www.youtube.com/watch?v=PtCj1GlyQVY"
     }
    ],
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: patient far targets in the chant, the hold-and-swing in the vault, a 25-bar run for the gun, and nobody stands below the floor any more.",
+   "updated": "2026-12-05",
    "tags": [
     "sci-fi",
     "journey",
@@ -554,10 +583,10 @@
    ],
    "added": "2026-11-30",
    "workout": {
-    "squats_per_minute": 4.1,
-    "leans_per_minute": 22.3,
-    "strikes_per_minute": 11.1,
-    "intensity": 41.6
+    "squats_per_minute": 4.4,
+    "leans_per_minute": 23.3,
+    "strikes_per_minute": 7.0,
+    "intensity": 39.1
    },
    "page": "index.html#halo-theme-ring-assault",
    "audio_included": false,
@@ -586,25 +615,26 @@
     "__RobotLand",
     "BeatSpawn_Stationary",
     "BeatSpawn_Stationary_Early",
+    "BeatSpawn_Stationary_NoFire",
     "Gallop_Forward_BeatShoot",
-    "Gallop_Forward_NoShoot",
-    "Run_BeatShoot_Stop"
+    "Run_BeatShoot_Stop",
+    "Stationary_Early"
    ],
    "counts": {
-    "prop_models": 286,
-    "model_triangles": 112014,
-    "placed_triangles": 193112,
+    "prop_models": 319,
+    "model_triangles": 116330,
+    "placed_triangles": 198214,
     "ground_triangles": 200,
     "enemies": {
-     "Normal": 241
+     "Normal": 282
     },
     "obstacles": {
-     "Normal": 102
+     "Normal": 107
     }
    },
    "level": "halo-theme-ring-assault/level.gunkata.zip",
-   "level_sha256": "bbd698855b9733b2e7ec12f4d70cc7a238adec1c545393ac83da9fb8fb6bc7f9",
-   "level_bytes": 1662426,
+   "level_sha256": "109289345a4acab7cdff1a448741fd00c5b67aec9d2ee4ca695fe168455c55f4",
+   "level_bytes": 1690262,
    "cover": "halo-theme-ring-assault/cover.png",
    "poster": "halo-theme-ring-assault/poster.jpg",
    "previews": [
@@ -612,8 +642,8 @@
     "halo-theme-ring-assault/preview-2.png",
     "halo-theme-ring-assault/preview-3.png"
    ],
-   "enemies_per_minute": 62.5,
-   "moves_per_minute": 26.4,
+   "enemies_per_minute": 73.1,
+   "moves_per_minute": 27.7,
    "intensity_band": "high",
    "packs": [
     {
@@ -636,7 +666,7 @@
    "path": "he-s-a-pirate-black-tide/",
    "manifest": "he-s-a-pirate-black-tide/manifest.json",
    "title": "He's A Pirate - Black Tide",
-   "version": "1.0.0",
+   "version": "2.0.0",
    "description": "A port under the guns of a black ship, a cave of cursed gold, a battle at sea, and the beast from the deep.",
    "song": {
     "title": "He's A Pirate",
@@ -661,16 +691,18 @@
      "url": "https://www.youtube.com/watch?v=vGG9CKaCakU"
     }
    ],
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: broadsides ripple across the drums, boarders walk up the beach and the deck, the sway leads into one long lean along the tentacles, and the gun runs through the finale.",
+   "updated": "2026-12-05",
    "tags": [
     "pirates",
     "sea"
    ],
    "added": "2026-12-02",
    "workout": {
-    "squats_per_minute": 4.3,
-    "leans_per_minute": 16.4,
-    "strikes_per_minute": 13.4,
-    "intensity": 38.4
+    "squats_per_minute": 5.9,
+    "leans_per_minute": 16.7,
+    "strikes_per_minute": 8.5,
+    "intensity": 37.0
    },
    "page": "index.html#he-s-a-pirate-black-tide",
    "audio_included": false,
@@ -697,26 +729,27 @@
    "sequences": [
     "__DefaultEnemySequence",
     "__DefaultShieldRun",
-    "__RobotLand",
-    "BeatSpawn_Run_Shoot_Stop",
     "BeatSpawn_Stationary",
-    "Gallop_Forward_NoShoot"
+    "BeatSpawn_Stationary_Early",
+    "BeatSpawn_Stationary_NoFire",
+    "Gallop_Forward_NoShoot",
+    "Walk_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 362,
-    "model_triangles": 232154,
-    "placed_triangles": 371034,
+    "prop_models": 384,
+    "model_triangles": 253760,
+    "placed_triangles": 392298,
     "ground_triangles": 164,
     "enemies": {
-     "Normal": 198
+     "Normal": 199
     },
     "obstacles": {
-     "Normal": 63
+     "Normal": 69
     }
    },
    "level": "he-s-a-pirate-black-tide/level.gunkata.zip",
-   "level_sha256": "081d45acfd14fa351e511b73e70c29d68ccc09181677f90c71a84f355936ed43",
-   "level_bytes": 3696584,
+   "level_sha256": "a5a4a14a98ca9fa5696852d4571ca62c13cfed4a868ebe0d74d0463d3cb37418",
+   "level_bytes": 4095016,
    "cover": "he-s-a-pirate-black-tide/cover.png",
    "poster": "he-s-a-pirate-black-tide/poster.jpg",
    "previews": [
@@ -724,8 +757,8 @@
     "he-s-a-pirate-black-tide/preview-2.png",
     "he-s-a-pirate-black-tide/preview-3.png"
    ],
-   "enemies_per_minute": 64.9,
-   "moves_per_minute": 20.7,
+   "enemies_per_minute": 65.2,
+   "moves_per_minute": 22.6,
    "intensity_band": "high",
    "packs": [
     {
@@ -751,7 +784,7 @@
    "path": "main-theme-rebel-run/",
    "manifest": "main-theme-rebel-run/manifest.json",
    "title": "Main Theme - Rebel Run",
-   "version": "1.0.0",
+   "version": "2.0.0",
    "description": "A desert under two suns, trenches on an ice world under a walker, and a hover-bike chase through a forest of giant trees to the bunker.",
    "song": {
     "title": "Main Theme",
@@ -772,6 +805,8 @@
      "url": "https://www.youtube.com/watch?v=ep5i8zGJvyc"
     }
    ],
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: the fanfare is the gun's the first time and the trench wall the second, real volleys on the big downbeats, and a sway on the bass in the quiet middle.",
+   "updated": "2026-12-05",
    "tags": [
     "sci-fi",
     "desert",
@@ -780,10 +815,10 @@
    ],
    "added": "2026-12-02",
    "workout": {
-    "squats_per_minute": 8.0,
-    "leans_per_minute": 32.7,
-    "strikes_per_minute": 7.1,
-    "intensity": 55.8
+    "squats_per_minute": 5.9,
+    "leans_per_minute": 19.4,
+    "strikes_per_minute": 4.3,
+    "intensity": 35.5
    },
    "page": "index.html#main-theme-rebel-run",
    "audio_included": false,
@@ -818,23 +853,27 @@
     "__DefaultShieldRun",
     "__RobotLand",
     "BeatSpawn_Stationary",
-    "Gallop_Forward_BeatShoot"
+    "BeatSpawn_Stationary_Early",
+    "BeatSpawn_Stationary_NoFire",
+    "Gallop_Forward_BeatShoot",
+    "Run Forward_Shoot",
+    "Stationary_Early"
    ],
    "counts": {
-    "prop_models": 185,
-    "model_triangles": 98846,
-    "placed_triangles": 198678,
+    "prop_models": 182,
+    "model_triangles": 96938,
+    "placed_triangles": 187020,
     "ground_triangles": 172,
     "enemies": {
-     "Normal": 160
+     "Normal": 198
     },
     "obstacles": {
-     "Normal": 132
+     "Normal": 82
     }
    },
    "level": "main-theme-rebel-run/level.gunkata.zip",
-   "level_sha256": "244f999c2ee0a95a4e832df993467581a8bbbba540c2b0c4395b3840b3ab5b5e",
-   "level_bytes": 1446570,
+   "level_sha256": "1e69baee01c25ef47e00d9d49605e344b32de704a67994cdfa01eb5a09ad26e3",
+   "level_bytes": 1420992,
    "cover": "main-theme-rebel-run/cover.png",
    "poster": "main-theme-rebel-run/poster.jpg",
    "previews": [
@@ -842,9 +881,9 @@
     "main-theme-rebel-run/preview-2.png",
     "main-theme-rebel-run/preview-3.png"
    ],
-   "enemies_per_minute": 49.4,
-   "moves_per_minute": 40.7,
-   "intensity_band": "high",
+   "enemies_per_minute": 61.1,
+   "moves_per_minute": 25.3,
+   "intensity_band": "moderate",
    "packs": [
     {
      "id": "maintheme.legion",
@@ -878,7 +917,7 @@
    "path": "mona-lisa-overdrive-system-failure/",
    "manifest": "mona-lisa-overdrive-system-failure/manifest.json",
    "title": "Mona Lisa Overdrive - System Failure",
-   "version": "1.0.0",
+   "version": "2.0.0",
    "description": "A government lobby, a rooftop among night towers, and a freeway chase on a trailer deck, until the world dissolves into falling code.",
    "song": {
     "title": "Mona Lisa Overdrive",
@@ -903,16 +942,18 @@
      "url": "https://www.youtube.com/watch?v=2TexAPm6i8I"
     }
    ],
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: a sway to the synth in the intro, footwork in the lift shaft, the freeway as a long shooting run with agents landing on car roofs, and a new ending.",
+   "updated": "2026-12-05",
    "tags": [
     "action",
     "city"
    ],
    "added": "2026-12-02",
    "workout": {
-    "squats_per_minute": 7.9,
-    "leans_per_minute": 9.1,
-    "strikes_per_minute": 11.3,
-    "intensity": 36.2
+    "squats_per_minute": 7.4,
+    "leans_per_minute": 20.4,
+    "strikes_per_minute": 8.1,
+    "intensity": 43.3
    },
    "page": "index.html#mona-lisa-overdrive-system-failure",
    "audio_included": false,
@@ -944,28 +985,31 @@
     "__DefaultEnemySequence",
     "__DefaultShieldRun",
     "__RobotLand",
+    "BeatSpawn_Run_Shoot_Stop",
     "BeatSpawn_Stationary",
+    "BeatSpawn_Stationary_Early",
+    "BeatSpawn_Stationary_NoFire",
     "Gallop_Forward_BeatShoot",
-    "Gallop_Forward_NoShoot",
     "Run Forward_Shoot",
     "Run_Shoot_Stop",
+    "Stationary_Early",
     "Walk_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 289,
-    "model_triangles": 231434,
-    "placed_triangles": 487186,
+    "prop_models": 298,
+    "model_triangles": 230800,
+    "placed_triangles": 496376,
     "ground_triangles": 208,
     "enemies": {
-     "Normal": 243
+     "Normal": 277
     },
     "obstacles": {
-     "Normal": 69
+     "Normal": 121
     }
    },
    "level": "mona-lisa-overdrive-system-failure/level.gunkata.zip",
-   "level_sha256": "65237b79c508cb0238a13fe7d69152d5574b136cec4a5840fec5c8e20c05222c",
-   "level_bytes": 2685204,
+   "level_sha256": "ddae8792b21f4f5b50c55bd5692bd64cf815daea052ac80427a4d511bcf006e2",
+   "level_bytes": 2696837,
    "cover": "mona-lisa-overdrive-system-failure/cover.png",
    "poster": "mona-lisa-overdrive-system-failure/poster.jpg",
    "previews": [
@@ -973,9 +1017,9 @@
     "mona-lisa-overdrive-system-failure/preview-2.png",
     "mona-lisa-overdrive-system-failure/preview-3.png"
    ],
-   "enemies_per_minute": 59.7,
-   "moves_per_minute": 17.0,
-   "intensity_band": "moderate",
+   "enemies_per_minute": 68.0,
+   "moves_per_minute": 27.8,
+   "intensity_band": "high",
    "packs": [
     {
      "id": "overdrive.enforcers",

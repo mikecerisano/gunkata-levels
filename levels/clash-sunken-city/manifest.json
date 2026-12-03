@@ -2,7 +2,9 @@
  "format": 4,
  "slug": "clash-sunken-city",
  "title": "Clash - Sunken City",
- "version": "1.0.0",
+ "version": "2.0.0",
+ "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: the shooting swings with the band, punch runs alternate with bomb barrages in the finale, and it ends on a bomb a beat before the giant arrives.",
+ "updated": "2026-12-05",
  "description": "Down past a bronze giant into a sunken art-deco city: neon halls, a diving-suit guardian, and a giant rising from the core as the dome gives way.",
  "song": {
   "title": "Clash",
@@ -35,9 +37,9 @@
  ],
  "workout": {
   "squats_per_minute": 6.0,
-  "leans_per_minute": 14.1,
-  "strikes_per_minute": 19.6,
-  "intensity": 45.7
+  "leans_per_minute": 11.5,
+  "strikes_per_minute": 12.6,
+  "intensity": 36.1
  },
  "audio": {
   "file": "song.ogg",
@@ -93,27 +95,31 @@
   "__DefaultEnemySequence",
   "__DefaultShieldRun",
   "__RobotLand",
+  "BeatSpawn_Run_Shoot_Stop",
   "BeatSpawn_Stationary",
-  "BeatSpawn_Stationary_AimOnly",
+  "BeatSpawn_Stationary_Early",
   "BeatSpawn_Stationary_NoFire",
-  "Gallop_Forward_NoShoot"
+  "Gallop_Forward_NoShoot",
+  "Run_Shoot_Stop",
+  "Stationary_Early",
+  "Walk_Shoot_Stop"
  ],
  "counts": {
-  "prop_models": 385,
-  "model_triangles": 248290,
-  "placed_triangles": 415866,
+  "prop_models": 377,
+  "model_triangles": 240062,
+  "placed_triangles": 405550,
   "ground_triangles": 196,
   "enemies": {
-   "Normal": 273
+   "Normal": 267
   },
   "obstacles": {
-   "Normal": 77
+   "Normal": 71
   }
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "22b0f210ff027fecbaf3604f9b4cd7f13cab8df0bb39beb5ee0b3ac48ce67ac2",
-  "level_bytes": 3552303,
+  "level_sha256": "9150b3caeb213035173d310b0c5b0c832af26ba18ce28b0d21477569229773fc",
+  "level_bytes": 3438712,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",

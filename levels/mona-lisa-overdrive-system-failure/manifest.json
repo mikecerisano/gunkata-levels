@@ -2,7 +2,9 @@
  "format": 4,
  "slug": "mona-lisa-overdrive-system-failure",
  "title": "Mona Lisa Overdrive - System Failure",
- "version": "1.0.0",
+ "version": "2.0.0",
+ "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: a sway to the synth in the intro, footwork in the lift shaft, the freeway as a long shooting run with agents landing on car roofs, and a new ending.",
+ "updated": "2026-12-05",
  "description": "A government lobby, a rooftop among night towers, and a freeway chase on a trailer deck, until the world dissolves into falling code.",
  "song": {
   "title": "Mona Lisa Overdrive",
@@ -42,10 +44,10 @@
   "Normal"
  ],
  "workout": {
-  "squats_per_minute": 7.9,
-  "leans_per_minute": 9.1,
-  "strikes_per_minute": 11.3,
-  "intensity": 36.2
+  "squats_per_minute": 7.4,
+  "leans_per_minute": 20.4,
+  "strikes_per_minute": 8.1,
+  "intensity": 43.3
  },
  "audio": {
   "file": "song.ogg",
@@ -99,29 +101,32 @@
   "__DefaultEnemySequence",
   "__DefaultShieldRun",
   "__RobotLand",
+  "BeatSpawn_Run_Shoot_Stop",
   "BeatSpawn_Stationary",
+  "BeatSpawn_Stationary_Early",
+  "BeatSpawn_Stationary_NoFire",
   "Gallop_Forward_BeatShoot",
-  "Gallop_Forward_NoShoot",
   "Run Forward_Shoot",
   "Run_Shoot_Stop",
+  "Stationary_Early",
   "Walk_Shoot_Stop"
  ],
  "counts": {
-  "prop_models": 289,
-  "model_triangles": 231434,
-  "placed_triangles": 487186,
+  "prop_models": 298,
+  "model_triangles": 230800,
+  "placed_triangles": 496376,
   "ground_triangles": 208,
   "enemies": {
-   "Normal": 243
+   "Normal": 277
   },
   "obstacles": {
-   "Normal": 69
+   "Normal": 121
   }
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "65237b79c508cb0238a13fe7d69152d5574b136cec4a5840fec5c8e20c05222c",
-  "level_bytes": 2685204,
+  "level_sha256": "ddae8792b21f4f5b50c55bd5692bd64cf815daea052ac80427a4d511bcf006e2",
+  "level_bytes": 2696837,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",

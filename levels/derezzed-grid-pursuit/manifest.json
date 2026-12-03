@@ -2,7 +2,9 @@
  "format": 3,
  "slug": "derezzed-grid-pursuit",
  "title": "Derezzed - Grid Pursuit",
- "version": "2.0.0",
+ "version": "3.0.0",
+ "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: enemies arrive in pods of light on the bass, the drop is a five-enemy volley, and the level ends on a lean round the falling deck plate.",
+ "updated": "2026-12-05",
  "description": "Race rival light cycles and outrun the fall of the city's relay carrier.",
  "song": {
   "title": "Derezzed",
@@ -38,10 +40,10 @@
   "Normal"
  ],
  "workout": {
-  "squats_per_minute": 4.6,
-  "leans_per_minute": 28.0,
-  "strikes_per_minute": 9.7,
-  "intensity": 46.9
+  "squats_per_minute": 10.3,
+  "leans_per_minute": 17.1,
+  "strikes_per_minute": 7.4,
+  "intensity": 45.1
  },
  "audio": {
   "file": "song.ogg",
@@ -89,27 +91,31 @@
   "__DefaultEnemySequence",
   "__DefaultShieldRun",
   "__RobotLand",
+  "BeatSpawn_Run_Shoot_Stop",
   "BeatSpawn_Stationary",
+  "BeatSpawn_Stationary_Early",
+  "BeatSpawn_Stationary_NoFire",
   "Gallop_Forward_BeatShoot",
-  "Run Forward_Shoot",
-  "Run_Shoot_Stop"
+  "Run_Shoot_Stop",
+  "Stationary_Early",
+  "Walk_Shoot_Stop"
  ],
  "counts": {
-  "prop_models": 149,
-  "model_triangles": 28944,
-  "placed_triangles": 47376,
+  "prop_models": 154,
+  "model_triangles": 30964,
+  "placed_triangles": 49936,
   "ground_triangles": 96,
   "enemies": {
-   "Normal": 100
+   "Normal": 122
   },
   "obstacles": {
-   "Normal": 61
+   "Normal": 56
   }
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "c3f4e29ca941c593aca765fcb8ddad0d29a074eccae498fb4b81f7bcdb015677",
-  "level_bytes": 359603,
+  "level_sha256": "d4f95e05421a0424d6861d0edcc549a04d53aca7e20c1b8d490d6f1011c61b9f",
+  "level_bytes": 377221,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",
