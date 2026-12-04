@@ -1,0 +1,779 @@
+{
+ "format": 1,
+ "id": "blacktide.drownedcrew",
+ "name": "DrownedCrew",
+ "version": "1.2.0",
+ "author": "Gunkata",
+ "license": "MIT",
+ "description": "A drowned pirate crew told apart by outline: a bandanaed skeleton deckhand in a torn shirt (one hit), a crimson officer in a tricorn and long coat with a cutlass (two), the tentacle-bearded sea captain in a horned hat with a crab claw (four), a sailor behind a hatch grating, a skeleton riding a sea beast, and a lit powder bomb. They fire musket balls.",
+ "requires": {
+  "game": "1.6.0.2",
+  "kit": "0.8.0",
+  "features": [
+   "enemy-set/1",
+   "prop-materials/1"
+  ]
+ },
+ "provides": {
+  "enemy_sets": [
+   "DrownedCrew"
+  ],
+  "prop_materials": [
+   "(DoNotEdit)LiveMat_Paint_BeachSand",
+   "(DoNotEdit)LiveMat_Paint_WetSand"
+  ]
+ },
+ "files": {
+  "meshes/drownedcrew_1sh_body.mesh": {
+   "bytes": 75610,
+   "sha256": "2c027581658b5a579cb144898c168a92bc34992ee8a0f97bd05e8e2b098fb288"
+  },
+  "meshes/drownedcrew_1sh_gun.mesh": {
+   "bytes": 7008,
+   "sha256": "1570145e11073d605b17a9f0a8a91f79cbbd3b340a79542278f3155c13b26406"
+  },
+  "meshes/drownedcrew_2sh_body.mesh": {
+   "bytes": 59156,
+   "sha256": "9a5dbf71a33f28ae7abf9b7929bfc6a70229ac469af01c87c728c01e8c7424ed"
+  },
+  "meshes/drownedcrew_2sh_gun.mesh": {
+   "bytes": 7008,
+   "sha256": "8a62fb223a6051b8fc0453ea03c5da28eed8b5bc5616c6962f62c3bcfea3cfa6"
+  },
+  "meshes/drownedcrew_4sh_body.mesh": {
+   "bytes": 156910,
+   "sha256": "61cd1237cd43e8f8632ee1b0d36520865f9b3f01329479d0cc6b2fb7586d2ce4"
+  },
+  "meshes/drownedcrew_4sh_gun.mesh": {
+   "bytes": 5328,
+   "sha256": "82e0f9dacf0b1aa5c1d13e65b2a8529324938001524341816457c847e3f6e23a"
+  },
+  "meshes/drownedcrew_flash.mesh": {
+   "bytes": 10296,
+   "sha256": "343fe2f4486fac62443e561d62fba418c5ad3b2812f93c20f0a770ea1c0cc96d"
+  },
+  "meshes/drownedcrew_flyer_body.mesh": {
+   "bytes": 14010,
+   "sha256": "b342253af60b288e5c60bc1a5dc16f086a68f8c2eadb3cc504e6de12f9fb24e2"
+  },
+  "meshes/drownedcrew_mounted_body.mesh": {
+   "bytes": 75610,
+   "sha256": "6985839afffba1b527892f31710dd3cc4f8fac6ae4611e14b607a0a2db23ec33"
+  },
+  "meshes/drownedcrew_mounted_gun.mesh": {
+   "bytes": 7008,
+   "sha256": "1570145e11073d605b17a9f0a8a91f79cbbd3b340a79542278f3155c13b26406"
+  },
+  "meshes/drownedcrew_mounted_mount.mesh": {
+   "bytes": 32624,
+   "sha256": "0290261788c4805cc5406ba2234839742a7c615719537e42acde3aa7a281a8a6"
+  },
+  "meshes/drownedcrew_shield_body.mesh": {
+   "bytes": 24570,
+   "sha256": "423a3ba13cd1aeb3d396611e9a44afa77ddafeb14061be035b9ee416510e8d81"
+  },
+  "meshes/drownedcrew_shield_shield.mesh": {
+   "bytes": 15240,
+   "sha256": "8ec277827c81e459b3ebf47294496c61065ec9d77bf10eaf55db578b289ef73f"
+  }
+ },
+ "enemy_sets": [
+  {
+   "name": "DrownedCrew",
+   "based_on": "Normal",
+   "materials": [
+    {
+     "name": "Bone",
+     "kind": "enemy_body",
+     "colour": [
+      0.78,
+      0.7,
+      0.5
+     ],
+     "edge": [
+      0.95,
+      0.9,
+      0.75
+     ]
+    },
+    {
+     "name": "Crimson",
+     "kind": "enemy_body",
+     "colour": [
+      0.5,
+      0.03,
+      0.04
+     ],
+     "edge": [
+      0.9,
+      0.45,
+      0.4
+     ]
+    },
+    {
+     "name": "Kelp",
+     "kind": "enemy_body",
+     "colour": [
+      0.03,
+      0.15,
+      0.12
+     ],
+     "edge": [
+      0.4,
+      0.85,
+      0.7
+     ]
+    },
+    {
+     "name": "Squid",
+     "kind": "enemy_body",
+     "colour": [
+      0.7,
+      0.62,
+      0.38
+     ],
+     "edge": [
+      0.95,
+      0.9,
+      0.7
+     ]
+    },
+    {
+     "name": "Tar",
+     "kind": "enemy_body",
+     "colour": [
+      0.24,
+      0.13,
+      0.05
+     ],
+     "edge": [
+      0.7,
+      0.55,
+      0.35
+     ]
+    },
+    {
+     "name": "Abyss",
+     "kind": "enemy_body",
+     "colour": [
+      0.15,
+      0.2,
+      0.66
+     ],
+     "edge": [
+      0.6,
+      0.7,
+      1.0
+     ]
+    },
+    {
+     "name": "Iron",
+     "kind": "enemy_body",
+     "colour": [
+      0.05,
+      0.05,
+      0.06
+     ],
+     "edge": [
+      0.55,
+      0.55,
+      0.6
+     ]
+    },
+    {
+     "name": "Spark",
+     "kind": "enemy_glow",
+     "colour": [
+      1.0,
+      0.55,
+      0.1
+     ]
+    },
+    {
+     "name": "Drowned",
+     "kind": "enemy_glow",
+     "colour": [
+      0.72,
+      1.0,
+      0.9
+     ]
+    },
+    {
+     "name": "Lens",
+     "kind": "enemy_glow",
+     "colour": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "meshes": {
+    "DrownedCrew_1SH_body": {
+     "file": "meshes/drownedcrew_1sh_body.mesh",
+     "float": "f4",
+     "vertices": 2710,
+     "triangles": 1310,
+     "unity_name": "enm_DrownedCrew_1SH_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Bone",
+       "triangles": 1286
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 24
+      }
+     ]
+    },
+    "DrownedCrew_1SH_gun": {
+     "file": "meshes/drownedcrew_1sh_gun.mesh",
+     "float": "f4",
+     "vertices": 258,
+     "triangles": 136,
+     "unity_name": "EnemyGun_DrownedCrew_1SH",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 136
+      }
+     ]
+    },
+    "DrownedCrew_2SH_body": {
+     "file": "meshes/drownedcrew_2sh_body.mesh",
+     "float": "f4",
+     "vertices": 2108,
+     "triangles": 1076,
+     "unity_name": "enm_DrownedCrew_2SH_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "Neck",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Crimson",
+       "triangles": 1000
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 76
+      }
+     ]
+    },
+    "DrownedCrew_2SH_gun": {
+     "file": "meshes/drownedcrew_2sh_gun.mesh",
+     "float": "f4",
+     "vertices": 258,
+     "triangles": 136,
+     "unity_name": "EnemyGun_DrownedCrew_2SH",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 136
+      }
+     ]
+    },
+    "DrownedCrew_4SH_body": {
+     "file": "meshes/drownedcrew_4sh_body.mesh",
+     "float": "f4",
+     "vertices": 5614,
+     "triangles": 2760,
+     "unity_name": "enm_DrownedCrew_4SH_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "Neck",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Kelp",
+       "triangles": 1800
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 104
+      },
+      {
+       "material": "Squid",
+       "triangles": 656
+      },
+      {
+       "material": "Lens",
+       "triangles": 24
+      },
+      {
+       "material": "Drowned",
+       "triangles": 164
+      },
+      {
+       "material": "Spark",
+       "triangles": 12
+      }
+     ]
+    },
+    "DrownedCrew_4SH_gun": {
+     "file": "meshes/drownedcrew_4sh_gun.mesh",
+     "float": "f4",
+     "vertices": 196,
+     "triangles": 104,
+     "unity_name": "EnemyGun_DrownedCrew_4SH",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 104
+      }
+     ]
+    },
+    "DrownedCrew_Shield_body": {
+     "file": "meshes/drownedcrew_shield_body.mesh",
+     "float": "f4",
+     "vertices": 870,
+     "triangles": 470,
+     "unity_name": "enm_DrownedCrew_Shield_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Tar",
+       "triangles": 446
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 24
+      }
+     ]
+    },
+    "DrownedCrew_Shield_shield": {
+     "file": "meshes/drownedcrew_shield_shield.mesh",
+     "float": "f4",
+     "vertices": 564,
+     "triangles": 284,
+     "unity_name": "EnemyShield_DrownedCrew_Shield",
+     "submeshes": [
+      {
+       "material": "role:glow",
+       "triangles": 24
+      },
+      {
+       "material": "role:body",
+       "triangles": 260
+      }
+     ]
+    },
+    "DrownedCrew_Mounted_body": {
+     "file": "meshes/drownedcrew_mounted_body.mesh",
+     "float": "f4",
+     "vertices": 2710,
+     "triangles": 1310,
+     "unity_name": "enm_DrownedCrew_Mounted_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Bone",
+       "triangles": 1286
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 24
+      }
+     ]
+    },
+    "DrownedCrew_Mounted_gun": {
+     "file": "meshes/drownedcrew_mounted_gun.mesh",
+     "float": "f4",
+     "vertices": 258,
+     "triangles": 136,
+     "unity_name": "EnemyGun_DrownedCrew_Mounted",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 136
+      }
+     ]
+    },
+    "DrownedCrew_Mounted_mount": {
+     "file": "meshes/drownedcrew_mounted_mount.mesh",
+     "float": "f4",
+     "vertices": 1160,
+     "triangles": 604,
+     "unity_name": "enm_DrownedCrew_Mounted_mount_geo",
+     "bones": [
+      "Head",
+      "L Forearm",
+      "L Thigh",
+      "L UpperArm",
+      "Neck1",
+      "Pelvis",
+      "R Forearm",
+      "R Thigh",
+      "R UpperArm",
+      "Spine",
+      "Spine1",
+      "Spine2",
+      "Tail01",
+      "Tail02",
+      "Tail03",
+      "Tail04",
+      "Tail05"
+     ],
+     "submeshes": [
+      {
+       "material": "Abyss",
+       "triangles": 580
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 24
+      }
+     ]
+    },
+    "DrownedCrew_Flyer_body": {
+     "file": "meshes/drownedcrew_flyer_body.mesh",
+     "float": "f4",
+     "vertices": 498,
+     "triangles": 260,
+     "unity_name": "enm_DrownedCrew_Flyer_geo",
+     "bones": [
+      "Head"
+     ],
+     "submeshes": [
+      {
+       "material": "Iron",
+       "triangles": 188
+      },
+      {
+       "material": "Spark",
+       "triangles": 72
+      }
+     ]
+    },
+    "DrownedCrew_flash": {
+     "file": "meshes/drownedcrew_flash.mesh",
+     "float": "f4",
+     "vertices": 396,
+     "triangles": 132,
+     "unity_name": "EnemyMuzzleFlashMesh_DrownedCrew",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 132
+      }
+     ]
+    }
+   },
+   "enemies": [
+    {
+     "slot": "Normal",
+     "base": "henchman_1sh",
+     "prefab_name": "Enemy_DrownedCrew_1SH",
+     "ragdoll_name": "Ragdoll_Enemy_DrownedCrew_1SH",
+     "mesh": "DrownedCrew_1SH_body",
+     "gun": {
+      "mode": "main",
+      "mesh": "DrownedCrew_1SH_gun",
+      "muzzle": [
+       0.0,
+       0.05,
+       0.4
+      ]
+     },
+     "death": {
+      "detach": [
+       {
+        "bone": "Head",
+        "name": "DrownedCrew_Skull_Detach",
+        "impulse": [
+         0.3,
+         3.6,
+         -1.6
+        ],
+        "spin": 10.0,
+        "variance": 0.5,
+        "mass": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "slot": "Tough",
+     "base": "henchman_2sh",
+     "prefab_name": "Enemy_DrownedCrew_2SH",
+     "ragdoll_name": "Ragdoll_Enemy_DrownedCrew_2SH",
+     "scale": 1.08,
+     "mesh": "DrownedCrew_2SH_body",
+     "gun": {
+      "mode": "main",
+      "mesh": "DrownedCrew_2SH_gun",
+      "muzzle": [
+       0.0,
+       0.05,
+       0.34
+      ]
+     },
+     "death": {
+      "detach": [
+       {
+        "bone": "Neck",
+        "name": "DrownedCrew_Hat_Detach",
+        "impulse": [
+         0.6,
+         3.8,
+         -1.2
+        ],
+        "spin": 9.0,
+        "variance": 0.5,
+        "mass": 0.4
+       }
+      ]
+     }
+    },
+    {
+     "slot": "Heavy",
+     "base": "henchman_4sh",
+     "prefab_name": "Enemy_DrownedCrew_4SH",
+     "ragdoll_name": "Ragdoll_Enemy_DrownedCrew_4SH",
+     "scale": 1.15,
+     "mesh": "DrownedCrew_4SH_body",
+     "gun": {
+      "mode": "main",
+      "mesh": "DrownedCrew_4SH_gun",
+      "muzzle": [
+       0.0,
+       0.06,
+       0.52
+      ]
+     },
+     "death": {
+      "detach": [
+       {
+        "bone": "LeftHand",
+        "name": "DrownedCrew_Claw_Detach",
+        "impulse": [
+         -2.6,
+         2.4,
+         -0.6
+        ],
+        "spin": 7.0,
+        "variance": 0.5,
+        "mass": 1.4
+       },
+       {
+        "bone": "Neck",
+        "name": "DrownedCrew_CaptainHat_Detach",
+        "impulse": [
+         0.4,
+         3.8,
+         -1.4
+        ],
+        "spin": 8.0,
+        "variance": 0.5,
+        "mass": 0.6
+       }
+      ],
+      "mass_scale": 1.6
+     }
+    },
+    {
+     "slot": "Shield",
+     "base": "henchman_shield",
+     "prefab_name": "Enemy_DrownedCrew_Shield",
+     "ragdoll_name": "Ragdoll_Enemy_DrownedCrew_Shield",
+     "mesh": "DrownedCrew_Shield_body",
+     "shield": "DrownedCrew_Shield_shield",
+     "static_materials": {
+      "body": "Tar",
+      "shield_glow": "Spark"
+     }
+    },
+    {
+     "slot": "Mounted",
+     "base": "robot_mounted",
+     "prefab_name": "Enemy_DrownedCrew_Mounted",
+     "ragdoll_name": "Ragdoll_Enemy_DrownedCrew_Mounted",
+     "scale": 1.18,
+     "mesh": "DrownedCrew_Mounted_body",
+     "gun": {
+      "mode": "main",
+      "mesh": "DrownedCrew_Mounted_gun",
+      "muzzle": [
+       0.0,
+       0.05,
+       0.4
+      ]
+     },
+     "mount": "DrownedCrew_Mounted_mount",
+     "death": {
+      "detach": [
+       {
+        "bone": "Head",
+        "name": "DrownedCrew_RiderSkull_Detach",
+        "impulse": [
+         0.0,
+         3.4,
+         -1.2
+        ],
+        "spin": 8.0,
+        "variance": 0.5,
+        "mass": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "slot": "FlyingBomb",
+     "base": "flying_skull",
+     "prefab_name": "Enemy_DrownedCrew_Flyer",
+     "ragdoll_name": "Ragdoll_Enemy_DrownedCrew_Flyer",
+     "mesh": "DrownedCrew_Flyer_body"
+    }
+   ],
+   "shots": {
+    "projectile": {
+     "shape": {
+      "kind": "slug",
+      "nose_radius": 0.09,
+      "nose_length": 0.12,
+      "tip_z": 0.06,
+      "trail_length": 0.5,
+      "trail_radius": 0.6,
+      "trail_z": -0.08
+     },
+     "mesh_name": "DrownedCrewRound",
+     "prefab_name": "EnemyProjectile_DrownedCrew"
+    },
+    "cheap": {
+     "shape": {
+      "kind": "streak",
+      "radius": 0.9,
+      "length": 0.6,
+      "tip_z": 0.06
+     },
+     "mesh_name": "DrownedCrewRoundCheap",
+     "prefab_name": "EnemyProjectileCheap_DrownedCrew"
+    },
+    "flash": {
+     "mesh": "DrownedCrew_flash",
+     "material_name": "MuzzleFlash_DrownedCrew",
+     "prefab_name": "EnemyMuzzleFlash_DrownedCrew",
+     "gradient": [
+      [
+       1.0,
+       1.0,
+       0.85
+      ],
+      [
+       1.0,
+       0.6,
+       0.15
+      ],
+      [
+       0.55,
+       0.25,
+       0.08
+      ]
+     ]
+    }
+   }
+  }
+ ],
+ "prop_materials": [
+  {
+   "kind": "paint",
+   "name": "BeachSand",
+   "colour": [
+    0.74,
+    0.57,
+    0.24
+   ]
+  },
+  {
+   "kind": "paint",
+   "name": "WetSand",
+   "colour": [
+    0.4,
+    0.28,
+    0.12
+   ]
+  }
+ ]
+}

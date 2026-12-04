@@ -1,0 +1,931 @@
+{
+ "format": 1,
+ "id": "maintheme.legion",
+ "name": "Legion",
+ "version": "2.4.0",
+ "author": "Gunkata",
+ "license": "MIT",
+ "description": "A legion of an empire, told apart by outline: a white armoured legionary with a domed, frowning helmet and shoulder bells (one hit), a taller aviator in black with breather hoses and a lit chest box (two), a tall crimson warden in a floor-length robe and cape with a pointed face plate and a pike (four), a frost guard with a brimmed helmet, cowl and skirt behind a blast shield, an outrider on a hover bike and a floating seeker machine. They fire red bolts.",
+ "requires": {
+  "game": "1.6.0.2",
+  "kit": "0.10.0",
+  "features": [
+   "enemy-set/1",
+   "prop-materials/1",
+   "prop-materials/2"
+  ]
+ },
+ "provides": {
+  "enemy_sets": [
+   "Legion"
+  ],
+  "prop_materials": [
+   "(DoNotEdit)LiveMat_Paint_RobeBrown",
+   "(DoNotEdit)LiveMat_Paint_RustBrown",
+   "(DoNotEdit)LiveMat_Paint_DesertSand",
+   "(DoNotEdit)LiveMat_Paint_PackedSand",
+   "(DoNotEdit)LiveMat_Paint_Sandstone",
+   "(DoNotEdit)LiveMat_Flat_SunPale",
+   "(DoNotEdit)LiveMat_Flat_SkyBlue",
+   "(DoNotEdit)LiveMat_Flat_SkyHaze",
+   "(DoNotEdit)LiveMat_Additive_BlastGlow",
+   "(DoNotEdit)LiveMat_Additive_RingFire",
+   "(DoNotEdit)LiveMat_Additive_CoreWhite"
+  ]
+ },
+ "files": {
+  "meshes/legion_1sh_body.mesh": {
+   "bytes": 136126,
+   "sha256": "513e67e91a3ec118a4645f02089d1593327a55a7b59bcfb8903a270c33d5c1e3"
+  },
+  "meshes/legion_1sh_gun.mesh": {
+   "bytes": 10416,
+   "sha256": "9af09a55adbdc176385eff6e30f3e94204d529320b245149b766a4b42976f9be"
+  },
+  "meshes/legion_2sh_body.mesh": {
+   "bytes": 110854,
+   "sha256": "3e64034a33cd28e16c96f3951c8f939680e25bb6c6d7a60068407985d086a003"
+  },
+  "meshes/legion_2sh_gun.mesh": {
+   "bytes": 2616,
+   "sha256": "fe4a414d22dfccbad6c599bbc2b101c9d6e75af6e7c3bbf0020ccadde634688d"
+  },
+  "meshes/legion_4sh_body.mesh": {
+   "bytes": 68182,
+   "sha256": "22f36d2ca9870be77b2ed22c04edf7e94ced7a4b2f0cc0d20e476476940dc967"
+  },
+  "meshes/legion_4sh_gun.mesh": {
+   "bytes": 3600,
+   "sha256": "6052fad3fe9f96ef64120dfadf9f33155282ddf379a2f1cc51f967b0dd5c0e2e"
+  },
+  "meshes/legion_flash.mesh": {
+   "bytes": 8424,
+   "sha256": "6dd72d2929c40c0a2c1c2c327000f4d84e47c15c2c1bd9f545836725c6aa39d5"
+  },
+  "meshes/legion_flyer_body.mesh": {
+   "bytes": 54216,
+   "sha256": "dc608b1a3c8035d6424caf0dd0fe7f1a16821fa15db943e159f376820bb5e358"
+  },
+  "meshes/legion_mounted_body.mesh": {
+   "bytes": 88006,
+   "sha256": "11b0307f564050eb81bbb3369a429954c57d9b4614a011b2085cda63a9939bbc"
+  },
+  "meshes/legion_mounted_gun.mesh": {
+   "bytes": 2616,
+   "sha256": "fe4a414d22dfccbad6c599bbc2b101c9d6e75af6e7c3bbf0020ccadde634688d"
+  },
+  "meshes/legion_mounted_mount.mesh": {
+   "bytes": 24440,
+   "sha256": "c553e06a97f6dc27785614ad88bcbdaeec1a089271b4989176ec60f56e5a6f46"
+  },
+  "meshes/legion_shield_body.mesh": {
+   "bytes": 83560,
+   "sha256": "f7d8759a7febf4606917f6b60561bebc991ce510cdf691913c7fbdf88f030ef8"
+  },
+  "meshes/legion_shield_gun.mesh": {
+   "bytes": 10416,
+   "sha256": "9af09a55adbdc176385eff6e30f3e94204d529320b245149b766a4b42976f9be"
+  },
+  "meshes/legion_shield_shield.mesh": {
+   "bytes": 7464,
+   "sha256": "81fb1be0f46bc9dcfb5d1349123bf00fa5489af400face31ad4ddfcc347735f5"
+  }
+ },
+ "enemy_sets": [
+  {
+   "name": "Legion",
+   "based_on": "Robots",
+   "materials": [
+    {
+     "name": "White",
+     "kind": "enemy_body",
+     "colour": [
+      0.86,
+      0.87,
+      0.84
+     ],
+     "edge": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "name": "Crimson",
+     "kind": "enemy_body",
+     "colour": [
+      0.62,
+      0.03,
+      0.03
+     ]
+    },
+    {
+     "name": "Snow",
+     "kind": "enemy_body",
+     "colour": [
+      0.62,
+      0.66,
+      0.72
+     ],
+     "edge": [
+      0.9,
+      0.94,
+      1.0
+     ]
+    },
+    {
+     "name": "Night",
+     "kind": "enemy_body",
+     "colour": [
+      0.03,
+      0.03,
+      0.035
+     ],
+     "edge": [
+      0.7,
+      0.72,
+      0.8
+     ]
+    },
+    {
+     "name": "Steel",
+     "kind": "enemy_body",
+     "colour": [
+      0.42,
+      0.44,
+      0.47
+     ]
+    },
+    {
+     "name": "Glove",
+     "kind": "enemy_body",
+     "colour": [
+      0.02,
+      0.02,
+      0.025
+     ],
+     "edge": [
+      0.3,
+      0.3,
+      0.35
+     ]
+    },
+    {
+     "name": "Lens",
+     "kind": "enemy_glow",
+     "colour": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "name": "EyeWhite",
+     "kind": "enemy_glow",
+     "colour": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "name": "Visor",
+     "kind": "enemy_glow",
+     "colour": [
+      0.2,
+      1.0,
+      0.35
+     ]
+    },
+    {
+     "name": "Smoke",
+     "kind": "enemy_glow",
+     "colour": [
+      0.16,
+      0.18,
+      0.22
+     ]
+    },
+    {
+     "name": "PanelBlue",
+     "kind": "enemy_glow",
+     "colour": [
+      0.1,
+      0.45,
+      1.0
+     ]
+    },
+    {
+     "name": "PanelRed",
+     "kind": "enemy_glow",
+     "colour": [
+      1.0,
+      0.08,
+      0.05
+     ]
+    }
+   ],
+   "meshes": {
+    "Legion_1SH_body": {
+     "file": "meshes/legion_1sh_body.mesh",
+     "float": "f4",
+     "vertices": 4834,
+     "triangles": 2546,
+     "unity_name": "enm_Legion_1SH_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "White",
+       "triangles": 1842
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 88
+      },
+      {
+       "material": "Glove",
+       "triangles": 324
+      },
+      {
+       "material": "Lens",
+       "triangles": 220
+      },
+      {
+       "material": "EyeWhite",
+       "triangles": 72
+      }
+     ]
+    },
+    "Legion_1SH_gun": {
+     "file": "meshes/legion_1sh_gun.mesh",
+     "float": "f4",
+     "vertices": 384,
+     "triangles": 200,
+     "unity_name": "EnemyGun_Legion_1SH",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 200
+      }
+     ]
+    },
+    "Legion_2SH_body": {
+     "file": "meshes/legion_2sh_body.mesh",
+     "float": "f4",
+     "vertices": 3934,
+     "triangles": 2084,
+     "unity_name": "enm_Legion_2SH_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Night",
+       "triangles": 1484
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 36
+      },
+      {
+       "material": "EyeWhite",
+       "triangles": 36
+      },
+      {
+       "material": "PanelBlue",
+       "triangles": 24
+      },
+      {
+       "material": "PanelRed",
+       "triangles": 36
+      },
+      {
+       "material": "Glove",
+       "triangles": 368
+      },
+      {
+       "material": "Steel",
+       "triangles": 12
+      },
+      {
+       "material": "Smoke",
+       "triangles": 88
+      }
+     ]
+    },
+    "Legion_2SH_gun": {
+     "file": "meshes/legion_2sh_gun.mesh",
+     "float": "f4",
+     "vertices": 96,
+     "triangles": 52,
+     "unity_name": "EnemyGun_Legion_2SH",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 52
+      }
+     ]
+    },
+    "Legion_4SH_body": {
+     "file": "meshes/legion_4sh_body.mesh",
+     "float": "f4",
+     "vertices": 2422,
+     "triangles": 1272,
+     "unity_name": "enm_Legion_4SH_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine1",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Crimson",
+       "triangles": 1140
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 12
+      },
+      {
+       "material": "Glove",
+       "triangles": 88
+      },
+      {
+       "material": "Lens",
+       "triangles": 32
+      }
+     ]
+    },
+    "Legion_4SH_gun": {
+     "file": "meshes/legion_4sh_gun.mesh",
+     "float": "f4",
+     "vertices": 132,
+     "triangles": 72,
+     "unity_name": "EnemyGun_Legion_4SH",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 72
+      }
+     ]
+    },
+    "Legion_Shield_body": {
+     "file": "meshes/legion_shield_body.mesh",
+     "float": "f4",
+     "vertices": 2968,
+     "triangles": 1560,
+     "unity_name": "enm_Legion_Shield_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Snow",
+       "triangles": 1396
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 36
+      },
+      {
+       "material": "EyeWhite",
+       "triangles": 40
+      },
+      {
+       "material": "Lens",
+       "triangles": 88
+      }
+     ]
+    },
+    "Legion_Shield_gun": {
+     "file": "meshes/legion_shield_gun.mesh",
+     "float": "f4",
+     "vertices": 384,
+     "triangles": 200,
+     "unity_name": "EnemyGun_Legion_Shield",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 200
+      }
+     ]
+    },
+    "Legion_Shield_shield": {
+     "file": "meshes/legion_shield_shield.mesh",
+     "float": "f4",
+     "vertices": 276,
+     "triangles": 140,
+     "unity_name": "EnemyShield_Legion_Shield",
+     "submeshes": [
+      {
+       "material": "role:body",
+       "triangles": 116
+      },
+      {
+       "material": "role:glow",
+       "triangles": 24
+      }
+     ]
+    },
+    "Legion_Mounted_body": {
+     "file": "meshes/legion_mounted_body.mesh",
+     "float": "f4",
+     "vertices": 3130,
+     "triangles": 1626,
+     "unity_name": "enm_Legion_Mounted_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "White",
+       "triangles": 974
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 24
+      },
+      {
+       "material": "Glove",
+       "triangles": 536
+      },
+      {
+       "material": "EyeWhite",
+       "triangles": 40
+      },
+      {
+       "material": "Lens",
+       "triangles": 52
+      }
+     ]
+    },
+    "Legion_Mounted_gun": {
+     "file": "meshes/legion_mounted_gun.mesh",
+     "float": "f4",
+     "vertices": 96,
+     "triangles": 52,
+     "unity_name": "EnemyGun_Legion_Mounted",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 52
+      }
+     ]
+    },
+    "Legion_Mounted_mount": {
+     "file": "meshes/legion_mounted_mount.mesh",
+     "float": "f4",
+     "vertices": 872,
+     "triangles": 440,
+     "unity_name": "enm_Legion_Mounted_mount_geo",
+     "bones": [
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Steel",
+       "triangles": 380
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 60
+      }
+     ]
+    },
+    "Legion_Flyer_body": {
+     "file": "meshes/legion_flyer_body.mesh",
+     "float": "f4",
+     "vertices": 1920,
+     "triangles": 1036,
+     "unity_name": "enm_Legion_Flyer_geo",
+     "bones": [
+      "Head"
+     ],
+     "submeshes": [
+      {
+       "material": "Night",
+       "triangles": 840
+      },
+      {
+       "material": "Lens",
+       "triangles": 168
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 28
+      }
+     ]
+    },
+    "Legion_flash": {
+     "file": "meshes/legion_flash.mesh",
+     "float": "f4",
+     "vertices": 324,
+     "triangles": 108,
+     "unity_name": "EnemyMuzzleFlashMesh_Legion",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 108
+      }
+     ]
+    }
+   },
+   "enemies": [
+    {
+     "slot": "Normal",
+     "base": "robot_1sh",
+     "prefab_name": "Enemy_Legion_1SH",
+     "ragdoll_name": "Ragdoll_Enemy_Legion_1SH",
+     "mesh": "Legion_1SH_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Legion_1SH_gun"
+     },
+     "death": {
+      "detach": [
+       {
+        "bone": "Head",
+        "name": "Legion_Legionary_Helmet_Detach",
+        "impulse": [
+         0.0,
+         3.4,
+         -1.6
+        ],
+        "spin": 7.0,
+        "variance": 0.5,
+        "mass": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "slot": "Tough",
+     "base": "robot_2sh",
+     "prefab_name": "Enemy_Legion_2SH",
+     "ragdoll_name": "Ragdoll_Enemy_Legion_2SH",
+     "scale": 1.14,
+     "mesh": "Legion_2SH_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Legion_2SH_gun"
+     },
+     "death": {
+      "detach": [
+       {
+        "bone": "Head",
+        "name": "Legion_Aviator_Helmet_Detach",
+        "impulse": [
+         0.0,
+         3.2,
+         -1.4
+        ],
+        "spin": 7.0,
+        "variance": 0.5,
+        "mass": 1.2
+       }
+      ]
+     }
+    },
+    {
+     "slot": "Heavy",
+     "base": "robot_4sh",
+     "prefab_name": "Enemy_Legion_4SH",
+     "ragdoll_name": "Ragdoll_Enemy_Legion_4SH",
+     "scale": 1.14,
+     "mesh": "Legion_4SH_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Legion_4SH_gun"
+     },
+     "death": {
+      "detach": [
+       {
+        "bone": "Head",
+        "name": "Legion_Warden_Helmet_Detach",
+        "impulse": [
+         0.0,
+         3.0,
+         -1.2
+        ],
+        "spin": 6.0,
+        "variance": 0.5,
+        "mass": 1.6
+       },
+       {
+        "bone": "Spine1",
+        "name": "Legion_Warden_Mantle_Detach",
+        "impulse": [
+         0.6,
+         2.4,
+         -1.4
+        ],
+        "spin": 4.0,
+        "variance": 0.5,
+        "mass": 1.4
+       }
+      ],
+      "mass_scale": 1.8
+     }
+    },
+    {
+     "slot": "Shield",
+     "base": "robot_shield",
+     "prefab_name": "Enemy_Legion_Shield",
+     "ragdoll_name": "Ragdoll_Enemy_Legion_Shield",
+     "scale": 1.05,
+     "mesh": "Legion_Shield_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Legion_Shield_gun"
+     },
+     "shield": "Legion_Shield_shield",
+     "static_materials": {
+      "body": "Night",
+      "shield_glow": "Visor"
+     }
+    },
+    {
+     "slot": "Mounted",
+     "base": "robot_mounted",
+     "prefab_name": "Enemy_Legion_Mounted",
+     "ragdoll_name": "Ragdoll_Enemy_Legion_Mounted",
+     "scale": 1.1,
+     "mesh": "Legion_Mounted_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Legion_Mounted_gun"
+     },
+     "mount": "Legion_Mounted_mount",
+     "death": {
+      "detach": [
+       {
+        "bone": "Head",
+        "name": "Legion_Outrider_Helmet_Detach",
+        "impulse": [
+         0.0,
+         3.2,
+         -1.4
+        ],
+        "spin": 7.0,
+        "variance": 0.5,
+        "mass": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "slot": "FlyingBomb",
+     "base": "flying_skull",
+     "prefab_name": "Enemy_Legion_Flyer",
+     "ragdoll_name": "Ragdoll_Enemy_Legion_Flyer",
+     "mesh": "Legion_Flyer_body"
+    }
+   ],
+   "shots": {
+    "projectile": {
+     "shape": {
+      "kind": "radial",
+      "scale": 1.4
+     },
+     "mesh_name": "LegionRound",
+     "prefab_name": "EnemyProjectile_Legion"
+    },
+    "cheap": {
+     "shape": {
+      "kind": "radial",
+      "scale": 1.4
+     },
+     "mesh_name": "LegionRoundCheap",
+     "prefab_name": "EnemyProjectileCheap_Legion"
+    },
+    "flash": {
+     "mesh": "Legion_flash",
+     "material_name": "MuzzleFlash_Legion",
+     "prefab_name": "EnemyMuzzleFlash_Legion",
+     "gradient": [
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.45,
+       0.3
+      ],
+      [
+       1.0,
+       0.05,
+       0.02
+      ]
+     ]
+    },
+    "tint": {
+     "material_name": "EnemyBolt_Legion",
+     "base": [
+      1.0,
+      0.12,
+      0.06
+     ],
+     "tint": [
+      1.0,
+      0.18,
+      0.1
+     ],
+     "frame": [
+      0.85,
+      0.04,
+      0.02
+     ],
+     "fresnel": [
+      1.0,
+      0.7,
+      0.6
+     ],
+     "emission": [
+      1.0,
+      0.15,
+      0.08
+     ]
+    }
+   }
+  }
+ ],
+ "prop_materials": [
+  {
+   "kind": "paint",
+   "name": "RobeBrown",
+   "colour": [
+    0.22,
+    0.13,
+    0.06
+   ]
+  },
+  {
+   "kind": "paint",
+   "name": "RustBrown",
+   "colour": [
+    0.36,
+    0.17,
+    0.07
+   ]
+  },
+  {
+   "kind": "paint",
+   "name": "DesertSand",
+   "colour": [
+    0.8,
+    0.55,
+    0.26
+   ]
+  },
+  {
+   "kind": "paint",
+   "name": "PackedSand",
+   "colour": [
+    0.64,
+    0.42,
+    0.2
+   ]
+  },
+  {
+   "kind": "paint",
+   "name": "Sandstone",
+   "colour": [
+    0.8,
+    0.62,
+    0.42
+   ]
+  },
+  {
+   "kind": "flat",
+   "name": "SunPale",
+   "colour": [
+    1.0,
+    0.86,
+    0.52
+   ]
+  },
+  {
+   "kind": "flat",
+   "name": "SkyBlue",
+   "colour": [
+    0.48,
+    0.66,
+    0.88
+   ]
+  },
+  {
+   "kind": "flat",
+   "name": "SkyHaze",
+   "colour": [
+    0.7,
+    0.78,
+    0.84
+   ]
+  },
+  {
+   "kind": "additive",
+   "name": "BlastGlow",
+   "colour": [
+    1.0,
+    0.62,
+    0.3
+   ]
+  },
+  {
+   "kind": "additive",
+   "name": "RingFire",
+   "colour": [
+    1.0,
+    0.74,
+    0.4
+   ]
+  },
+  {
+   "kind": "additive",
+   "name": "CoreWhite",
+   "colour": [
+    1.0,
+    0.97,
+    0.9
+   ]
+  }
+ ]
+}

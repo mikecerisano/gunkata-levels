@@ -1,0 +1,791 @@
+{
+ "format": 1,
+ "id": "duelfates.automatons",
+ "name": "Automatons",
+ "version": "1.4.0",
+ "author": "Gunkata",
+ "license": "MIT",
+ "description": "A machine army told apart by outline: a rod-thin sand rodframe with a snouted head (one hit), a dark blue barrel-chested bulwark with club forearms (two), a copper three-legged crawler with twin arm cannons (four), the crawler behind a blue bubble shield, a small black seeker with a red eye, and a rodframe on a one-seat flying platform. They fire red bolts.",
+ "requires": {
+  "game": "1.6.0.2",
+  "kit": "0.10.0",
+  "features": [
+   "enemy-set/1",
+   "prop-materials/1",
+   "prop-materials/2"
+  ]
+ },
+ "provides": {
+  "enemy_sets": [
+   "Automatons"
+  ],
+  "prop_materials": [
+   "(DoNotEdit)LiveMat_Flat_LaserVeil",
+   "(DoNotEdit)LiveMat_Flat_LaserHeart",
+   "(DoNotEdit)LiveMat_Glass_LaserWall",
+   "(DoNotEdit)LiveMat_Additive_LaserGlow"
+  ]
+ },
+ "files": {
+  "meshes/automatons_1sh_body.mesh": {
+   "bytes": 36932,
+   "sha256": "4c9720e1f2fa3510f7bad4630a4944fdc601f2a549fc7415b6bf1240255da9b3"
+  },
+  "meshes/automatons_1sh_gun.mesh": {
+   "bytes": 3576,
+   "sha256": "dc5154b4bd62ddec27caf02070cd42267d32f18964b1ac41c7d4d4f6d0843bcd"
+  },
+  "meshes/automatons_2sh_body.mesh": {
+   "bytes": 38642,
+   "sha256": "a4bd16a25dd3fc86de03c83c37b5a8c43d0160dc5156fa38ce2785b62cbfac66"
+  },
+  "meshes/automatons_2sh_gun.mesh": {
+   "bytes": 4584,
+   "sha256": "1705c34c7f0ea936aa048fbeae8673519fffc3a26ba7ae188bc5e545d3c0822d"
+  },
+  "meshes/automatons_4sh_body.mesh": {
+   "bytes": 120324,
+   "sha256": "562f4b381f63204de18dcc33cdf54329c9c3390dcac906cf0cefafe5ead36677"
+  },
+  "meshes/automatons_4sh_gun.mesh": {
+   "bytes": 648,
+   "sha256": "e00bc128a0652f89590a119eb08961327045aad0741114339b6a2b669ce4489d"
+  },
+  "meshes/automatons_flash.mesh": {
+   "bytes": 8424,
+   "sha256": "26da6f155d3a4c5e0e05dc24c11f9a95a900be7290608c9788ba864e85e6c3af"
+  },
+  "meshes/automatons_flyer_body.mesh": {
+   "bytes": 8984,
+   "sha256": "fb05507c220cbd032e9c211543746bcf5009fcc82d8a815ccac0e1d39cb13bf8"
+  },
+  "meshes/automatons_mounted_body.mesh": {
+   "bytes": 36932,
+   "sha256": "4c9720e1f2fa3510f7bad4630a4944fdc601f2a549fc7415b6bf1240255da9b3"
+  },
+  "meshes/automatons_mounted_gun.mesh": {
+   "bytes": 3576,
+   "sha256": "dc5154b4bd62ddec27caf02070cd42267d32f18964b1ac41c7d4d4f6d0843bcd"
+  },
+  "meshes/automatons_mounted_mount.mesh": {
+   "bytes": 15128,
+   "sha256": "ce7321b3919ba922a71e27aeea789b8c6dbbf28936c8a9de0404fb74b8027f7a"
+  },
+  "meshes/automatons_shield_body.mesh": {
+   "bytes": 117936,
+   "sha256": "cbd01e8eafa4e938d7685010bfd0a4da5068ee1c59e7f243a4dbbd7039592663"
+  },
+  "meshes/automatons_shield_gun.mesh": {
+   "bytes": 648,
+   "sha256": "e00bc128a0652f89590a119eb08961327045aad0741114339b6a2b669ce4489d"
+  },
+  "meshes/automatons_shield_shield.mesh": {
+   "bytes": 62088,
+   "sha256": "61beed1605415ec48fd45a65ed8b6cd02d44c4f97c80b74d50777586ded9d6f1"
+  }
+ },
+ "enemy_sets": [
+  {
+   "name": "Automatons",
+   "based_on": "Robots",
+   "materials": [
+    {
+     "name": "Sand",
+     "kind": "enemy_body",
+     "colour": [
+      0.72,
+      0.56,
+      0.26
+     ]
+    },
+    {
+     "name": "Navy",
+     "kind": "enemy_body",
+     "colour": [
+      0.05,
+      0.09,
+      0.36
+     ],
+     "edge": [
+      0.45,
+      0.55,
+      0.8
+     ]
+    },
+    {
+     "name": "Copper",
+     "kind": "enemy_body",
+     "colour": [
+      0.52,
+      0.14,
+      0.03
+     ]
+    },
+    {
+     "name": "Black",
+     "kind": "enemy_body",
+     "colour": [
+      0.04,
+      0.04,
+      0.05
+     ],
+     "edge": [
+      0.5,
+      0.5,
+      0.55
+     ]
+    },
+    {
+     "name": "Rust",
+     "kind": "enemy_body",
+     "colour": [
+      0.3,
+      0.07,
+      0.04
+     ]
+    },
+    {
+     "name": "EyeRed",
+     "kind": "enemy_glow",
+     "colour": [
+      1.0,
+      0.1,
+      0.05
+     ]
+    },
+    {
+     "name": "Bubble",
+     "kind": "enemy_glow",
+     "colour": [
+      0.2,
+      0.45,
+      1.0
+     ]
+    }
+   ],
+   "meshes": {
+    "Automatons_1SH_body": {
+     "file": "meshes/automatons_1sh_body.mesh",
+     "float": "f4",
+     "vertices": 1316,
+     "triangles": 672,
+     "unity_name": "enm_Automatons_1SH_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine1",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Sand",
+       "triangles": 620
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 52
+      }
+     ]
+    },
+    "Automatons_1SH_gun": {
+     "file": "meshes/automatons_1sh_gun.mesh",
+     "float": "f4",
+     "vertices": 132,
+     "triangles": 68,
+     "unity_name": "EnemyGun_Automatons_1SH",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 68
+      }
+     ]
+    },
+    "Automatons_2SH_body": {
+     "file": "meshes/automatons_2sh_body.mesh",
+     "float": "f4",
+     "vertices": 1370,
+     "triangles": 732,
+     "unity_name": "enm_Automatons_2SH_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Navy",
+       "triangles": 696
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 36
+      }
+     ]
+    },
+    "Automatons_2SH_gun": {
+     "file": "meshes/automatons_2sh_gun.mesh",
+     "float": "f4",
+     "vertices": 168,
+     "triangles": 92,
+     "unity_name": "EnemyGun_Automatons_2SH",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 92
+      }
+     ]
+    },
+    "Automatons_4SH_body": {
+     "file": "meshes/automatons_4sh_body.mesh",
+     "float": "f4",
+     "vertices": 4308,
+     "triangles": 2104,
+     "unity_name": "enm_Automatons_4SH_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftShoulder",
+      "LeftUpLeg",
+      "RightShoulder",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Copper",
+       "triangles": 1968
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 80
+      },
+      {
+       "material": "EyeRed",
+       "triangles": 56
+      }
+     ]
+    },
+    "Automatons_4SH_gun": {
+     "file": "meshes/automatons_4sh_gun.mesh",
+     "float": "f4",
+     "vertices": 24,
+     "triangles": 12,
+     "unity_name": "EnemyGun_Automatons_4SH",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 12
+      }
+     ]
+    },
+    "Automatons_Shield_body": {
+     "file": "meshes/automatons_shield_body.mesh",
+     "float": "f4",
+     "vertices": 4224,
+     "triangles": 2056,
+     "unity_name": "enm_Automatons_Shield_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftShoulder",
+      "LeftUpLeg",
+      "RightShoulder",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Copper",
+       "triangles": 1968
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 32
+      },
+      {
+       "material": "EyeRed",
+       "triangles": 56
+      }
+     ]
+    },
+    "Automatons_Shield_gun": {
+     "file": "meshes/automatons_shield_gun.mesh",
+     "float": "f4",
+     "vertices": 24,
+     "triangles": 12,
+     "unity_name": "EnemyGun_Automatons_Shield",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 12
+      }
+     ]
+    },
+    "Automatons_Shield_shield": {
+     "file": "meshes/automatons_shield_shield.mesh",
+     "float": "f4",
+     "vertices": 2316,
+     "triangles": 1084,
+     "unity_name": "EnemyShield_Automatons_Shield",
+     "submeshes": [
+      {
+       "material": "role:body",
+       "triangles": 252
+      },
+      {
+       "material": "role:glow",
+       "triangles": 832
+      }
+     ]
+    },
+    "Automatons_Flyer_body": {
+     "file": "meshes/automatons_flyer_body.mesh",
+     "float": "f4",
+     "vertices": 320,
+     "triangles": 164,
+     "unity_name": "enm_Automatons_Flyer_geo",
+     "bones": [
+      "Head"
+     ],
+     "submeshes": [
+      {
+       "material": "Black",
+       "triangles": 136
+      },
+      {
+       "material": "EyeRed",
+       "triangles": 28
+      }
+     ]
+    },
+    "Automatons_Mounted_body": {
+     "file": "meshes/automatons_mounted_body.mesh",
+     "float": "f4",
+     "vertices": 1316,
+     "triangles": 672,
+     "unity_name": "enm_Automatons_Mounted_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine1",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Sand",
+       "triangles": 620
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 52
+      }
+     ]
+    },
+    "Automatons_Mounted_gun": {
+     "file": "meshes/automatons_mounted_gun.mesh",
+     "float": "f4",
+     "vertices": 132,
+     "triangles": 68,
+     "unity_name": "EnemyGun_Automatons_Mounted",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 68
+      }
+     ]
+    },
+    "Automatons_Mounted_mount": {
+     "file": "meshes/automatons_mounted_mount.mesh",
+     "float": "f4",
+     "vertices": 536,
+     "triangles": 288,
+     "unity_name": "enm_Automatons_Mounted_mount_geo",
+     "bones": [
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Rust",
+       "triangles": 200
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 88
+      }
+     ]
+    },
+    "Automatons_flash": {
+     "file": "meshes/automatons_flash.mesh",
+     "float": "f4",
+     "vertices": 324,
+     "triangles": 108,
+     "unity_name": "EnemyMuzzleFlashMesh_Automatons",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 108
+      }
+     ]
+    }
+   },
+   "enemies": [
+    {
+     "slot": "Normal",
+     "base": "robot_1sh",
+     "prefab_name": "Enemy_Automatons_1SH",
+     "ragdoll_name": "Ragdoll_Enemy_Automatons_1SH",
+     "mesh": "Automatons_1SH_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Automatons_1SH_gun"
+     },
+     "death": {
+      "detach": [
+       {
+        "bone": "Head",
+        "name": "Automatons_Rodframe_Head_Detach",
+        "impulse": [
+         0.4,
+         3.4,
+         -1.6
+        ],
+        "spin": 9.0,
+        "variance": 0.5,
+        "mass": 0.6
+       },
+       {
+        "bone": "Spine1",
+        "name": "Automatons_Rodframe_Pack_Detach",
+        "impulse": [
+         -0.6,
+         2.6,
+         -2.4
+        ],
+        "spin": 6.0,
+        "variance": 0.5,
+        "mass": 1.0
+       },
+       {
+        "bone": "RightForeArm",
+        "name": "Automatons_Rodframe_Arm_Detach",
+        "impulse": [
+         2.0,
+         2.0,
+         -0.6
+        ],
+        "spin": 8.0,
+        "variance": 0.5,
+        "mass": 0.5
+       }
+      ]
+     }
+    },
+    {
+     "slot": "Tough",
+     "base": "robot_2sh",
+     "prefab_name": "Enemy_Automatons_2SH",
+     "ragdoll_name": "Ragdoll_Enemy_Automatons_2SH",
+     "scale": 1.1,
+     "mesh": "Automatons_2SH_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Automatons_2SH_gun"
+     },
+     "death": {
+      "detach": [
+       {
+        "bone": "LeftForeArm",
+        "name": "Automatons_Bulwark_ArmL_Detach",
+        "impulse": [
+         -2.4,
+         2.4,
+         -0.8
+        ],
+        "spin": 7.0,
+        "variance": 0.5,
+        "mass": 1.2
+       },
+       {
+        "bone": "RightForeArm",
+        "name": "Automatons_Bulwark_ArmR_Detach",
+        "impulse": [
+         2.4,
+         2.4,
+         -0.8
+        ],
+        "spin": 7.0,
+        "variance": 0.5,
+        "mass": 1.2
+       },
+       {
+        "bone": "Head",
+        "name": "Automatons_Bulwark_Head_Detach",
+        "impulse": [
+         0.0,
+         3.2,
+         -1.2
+        ],
+        "spin": 6.0,
+        "variance": 0.5,
+        "mass": 0.8
+       }
+      ]
+     }
+    },
+    {
+     "slot": "Heavy",
+     "base": "robot_4sh",
+     "prefab_name": "Enemy_Automatons_4SH",
+     "ragdoll_name": "Ragdoll_Enemy_Automatons_4SH",
+     "scale": 1.1,
+     "mesh": "Automatons_4SH_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Automatons_4SH_gun"
+     },
+     "death": {
+      "detach": [
+       {
+        "bone": "Head",
+        "name": "Automatons_Crawler_Head_Detach",
+        "impulse": [
+         0.0,
+         3.0,
+         1.4
+        ],
+        "spin": 8.0,
+        "variance": 0.5,
+        "mass": 0.6
+       },
+       {
+        "bone": "LeftShoulder",
+        "name": "Automatons_Crawler_GunL_Detach",
+        "impulse": [
+         -2.4,
+         2.0,
+         0.4
+        ],
+        "spin": 7.0,
+        "variance": 0.5,
+        "mass": 1.0
+       },
+       {
+        "bone": "RightShoulder",
+        "name": "Automatons_Crawler_GunR_Detach",
+        "impulse": [
+         2.4,
+         2.0,
+         0.4
+        ],
+        "spin": 7.0,
+        "variance": 0.5,
+        "mass": 1.0
+       }
+      ],
+      "mass_scale": 1.6
+     }
+    },
+    {
+     "slot": "Shield",
+     "base": "robot_shield",
+     "prefab_name": "Enemy_Automatons_Shield",
+     "ragdoll_name": "Ragdoll_Enemy_Automatons_Shield",
+     "scale": 1.05,
+     "mesh": "Automatons_Shield_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Automatons_Shield_gun"
+     },
+     "shield": "Automatons_Shield_shield",
+     "static_materials": {
+      "body": "Copper",
+      "shield_glow": "Bubble"
+     }
+    },
+    {
+     "slot": "FlyingBomb",
+     "base": "flying_skull",
+     "prefab_name": "Enemy_Automatons_Flyer",
+     "ragdoll_name": "Ragdoll_Enemy_Automatons_Flyer",
+     "mesh": "Automatons_Flyer_body"
+    },
+    {
+     "slot": "Mounted",
+     "base": "robot_mounted",
+     "prefab_name": "Enemy_Automatons_Mounted",
+     "ragdoll_name": "Ragdoll_Enemy_Automatons_Mounted",
+     "mesh": "Automatons_Mounted_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Automatons_Mounted_gun"
+     },
+     "mount": "Automatons_Mounted_mount",
+     "death": {
+      "detach": [
+       {
+        "bone": "Head",
+        "name": "Automatons_Rider_Head_Detach",
+        "impulse": [
+         0.0,
+         3.4,
+         -1.2
+        ],
+        "spin": 8.0,
+        "variance": 0.5,
+        "mass": 0.6
+       }
+      ]
+     }
+    }
+   ],
+   "shots": {
+    "projectile": {
+     "shape": {
+      "kind": "radial",
+      "scale": 1.6
+     },
+     "mesh_name": "AutomatonsRound",
+     "prefab_name": "EnemyProjectile_Automatons"
+    },
+    "cheap": {
+     "shape": {
+      "kind": "radial",
+      "scale": 1.6
+     },
+     "mesh_name": "AutomatonsRoundCheap",
+     "prefab_name": "EnemyProjectileCheap_Automatons"
+    },
+    "flash": {
+     "mesh": "Automatons_flash",
+     "material_name": "MuzzleFlash_Automatons",
+     "prefab_name": "EnemyMuzzleFlash_Automatons",
+     "gradient": [
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       1.0,
+       0.55,
+       0.3
+      ],
+      [
+       1.0,
+       0.06,
+       0.02
+      ]
+     ]
+    },
+    "tint": {
+     "material_name": "EnemyBolt_Automatons",
+     "base": [
+      1.0,
+      0.12,
+      0.06
+     ],
+     "tint": [
+      1.0,
+      0.18,
+      0.1
+     ],
+     "frame": [
+      0.8,
+      0.04,
+      0.02
+     ],
+     "fresnel": [
+      1.0,
+      0.6,
+      0.5
+     ],
+     "emission": [
+      1.0,
+      0.15,
+      0.08
+     ]
+    }
+   }
+  }
+ ],
+ "prop_materials": [
+  {
+   "kind": "flat",
+   "name": "LaserVeil",
+   "colour": [
+    0.46,
+    0.02,
+    0.03
+   ]
+  },
+  {
+   "kind": "flat",
+   "name": "LaserHeart",
+   "colour": [
+    0.66,
+    0.04,
+    0.04
+   ]
+  },
+  {
+   "kind": "glass",
+   "name": "LaserWall",
+   "colour": [
+    1.0,
+    0.1,
+    0.05
+   ],
+   "opacity": 0.5
+  },
+  {
+   "kind": "additive",
+   "name": "LaserGlow",
+   "colour": [
+    0.7,
+    0.05,
+    0.02
+   ]
+  }
+ ]
+}

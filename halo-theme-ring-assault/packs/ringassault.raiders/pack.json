@@ -1,0 +1,767 @@
+{
+ "format": 1,
+ "id": "ringassault.raiders",
+ "name": "Raiders",
+ "version": "1.2.0",
+ "author": "Gunkata",
+ "license": "MIT",
+ "description": "Alien raiders told apart by outline: a short orange runt with a pyramid tank on its back (one hit), a tall blue champion with a swept helmet, four open mandibles and legs bent the other way (two), a grey-brown ape of a bruiser with long arms (four), a thin teal quillback behind a round energy shield, a violet rider on a hover bike, and a floating one-eyed orb. They fire fat green-white plasma bolts.",
+ "requires": {
+  "game": "1.6.0.2",
+  "kit": "0.8.0",
+  "features": [
+   "enemy-set/1"
+  ]
+ },
+ "provides": {
+  "enemy_sets": [
+   "Raiders"
+  ]
+ },
+ "files": {
+  "meshes/raiders_1sh_body.mesh": {
+   "bytes": 49688,
+   "sha256": "e6e16604f4f42739baac389d9cfbf3e53dc48582eeb6dc7bf0b3351f7c4b6046"
+  },
+  "meshes/raiders_1sh_gun.mesh": {
+   "bytes": 6336,
+   "sha256": "0e62acd198431797be4e1b0d373f5fead3324438c1775f564b25f9c8aca0a896"
+  },
+  "meshes/raiders_2sh_body.mesh": {
+   "bytes": 67938,
+   "sha256": "f461a02c6110757a45db9419eb8026733a943240be68f47a06f7964cecb7b01c"
+  },
+  "meshes/raiders_2sh_gun.mesh": {
+   "bytes": 7368,
+   "sha256": "98c50135da9a53fb76ddbe2750a60e7db927075ffa33f50adb32585e1d9c7f10"
+  },
+  "meshes/raiders_4sh_body.mesh": {
+   "bytes": 93812,
+   "sha256": "5363cef8dbd45a378fb5826250485bb3e8ebe856c94f1b46090bcdd0aa6798fb"
+  },
+  "meshes/raiders_4sh_gun.mesh": {
+   "bytes": 5928,
+   "sha256": "391295747a3cc109f5e6d6f04310b715cfc772513c86999fbcd7a742f42561da"
+  },
+  "meshes/raiders_flash.mesh": {
+   "bytes": 10920,
+   "sha256": "b6b77491dcb0e83192248b0d4c624afce98da6853592b092b1c2f061b6e9f928"
+  },
+  "meshes/raiders_flyer_body.mesh": {
+   "bytes": 13836,
+   "sha256": "37b5a82262ce9cbcf89f2ba48ca79cb181b4284a07d48165ca1a56ca382aac38"
+  },
+  "meshes/raiders_mounted_body.mesh": {
+   "bytes": 53998,
+   "sha256": "bfc903090360e8f138e58001d927cc94b092f491ad6c58124b926984e257837e"
+  },
+  "meshes/raiders_mounted_gun.mesh": {
+   "bytes": 7368,
+   "sha256": "98c50135da9a53fb76ddbe2750a60e7db927075ffa33f50adb32585e1d9c7f10"
+  },
+  "meshes/raiders_mounted_mount.mesh": {
+   "bytes": 26612,
+   "sha256": "1aa132106160fd47aaab17543443554812356f83e073515bc0f1cbc701cdf34b"
+  },
+  "meshes/raiders_shield_body.mesh": {
+   "bytes": 43970,
+   "sha256": "fef8ed6ed99d4cb8b534a15368d1e02f115e86d20cfa2d0ae10c5df1389d068e"
+  },
+  "meshes/raiders_shield_gun.mesh": {
+   "bytes": 6336,
+   "sha256": "0e62acd198431797be4e1b0d373f5fead3324438c1775f564b25f9c8aca0a896"
+  },
+  "meshes/raiders_shield_shield.mesh": {
+   "bytes": 25704,
+   "sha256": "4789a4733c7c0a5f86906a1a3e1efa5083fc0791ceee27eaa5053ee4f4fe4473"
+  }
+ },
+ "enemy_sets": [
+  {
+   "name": "Raiders",
+   "based_on": "Robots",
+   "materials": [
+    {
+     "name": "Orange",
+     "kind": "enemy_body",
+     "colour": [
+      0.85,
+      0.33,
+      0.03
+     ]
+    },
+    {
+     "name": "Blue",
+     "kind": "enemy_body",
+     "colour": [
+      0.05,
+      0.16,
+      0.75
+     ]
+    },
+    {
+     "name": "Fur",
+     "kind": "enemy_body",
+     "colour": [
+      0.27,
+      0.21,
+      0.17
+     ],
+     "edge": [
+      0.62,
+      0.56,
+      0.5
+     ]
+    },
+    {
+     "name": "Teal",
+     "kind": "enemy_body",
+     "colour": [
+      0.03,
+      0.45,
+      0.38
+     ]
+    },
+    {
+     "name": "Violet",
+     "kind": "enemy_body",
+     "colour": [
+      0.38,
+      0.08,
+      0.62
+     ]
+    },
+    {
+     "name": "Steel",
+     "kind": "enemy_body",
+     "colour": [
+      0.5,
+      0.53,
+      0.58
+     ]
+    },
+    {
+     "name": "PlasmaGreen",
+     "kind": "enemy_glow",
+     "colour": [
+      0.25,
+      1.0,
+      0.2
+     ]
+    },
+    {
+     "name": "PlasmaBlue",
+     "kind": "enemy_glow",
+     "colour": [
+      0.2,
+      0.65,
+      1.0
+     ]
+    },
+    {
+     "name": "ShieldCyan",
+     "kind": "enemy_glow",
+     "colour": [
+      0.25,
+      0.95,
+      1.0
+     ]
+    },
+    {
+     "name": "StrapRed",
+     "kind": "enemy_glow",
+     "colour": [
+      0.5,
+      0.07,
+      0.03
+     ]
+    }
+   ],
+   "meshes": {
+    "Raiders_1SH_body": {
+     "file": "meshes/raiders_1sh_body.mesh",
+     "float": "f4",
+     "vertices": 1760,
+     "triangles": 948,
+     "unity_name": "enm_Raiders_1SH_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftShoulder",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightShoulder",
+      "RightUpLeg",
+      "Spine",
+      "Spine1",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Orange",
+       "triangles": 848
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 44
+      },
+      {
+       "material": "PlasmaGreen",
+       "triangles": 56
+      }
+     ]
+    },
+    "Raiders_1SH_gun": {
+     "file": "meshes/raiders_1sh_gun.mesh",
+     "float": "f4",
+     "vertices": 232,
+     "triangles": 128,
+     "unity_name": "EnemyGun_Raiders_1SH",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 128
+      }
+     ]
+    },
+    "Raiders_2SH_body": {
+     "file": "meshes/raiders_2sh_body.mesh",
+     "float": "f4",
+     "vertices": 2418,
+     "triangles": 1248,
+     "unity_name": "enm_Raiders_2SH_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftShoulder",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightShoulder",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Blue",
+       "triangles": 1064
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 48
+      },
+      {
+       "material": "ShieldCyan",
+       "triangles": 136
+      }
+     ]
+    },
+    "Raiders_2SH_gun": {
+     "file": "meshes/raiders_2sh_gun.mesh",
+     "float": "f4",
+     "vertices": 270,
+     "triangles": 148,
+     "unity_name": "EnemyGun_Raiders_2SH",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 148
+      }
+     ]
+    },
+    "Raiders_4SH_body": {
+     "file": "meshes/raiders_4sh_body.mesh",
+     "float": "f4",
+     "vertices": 3332,
+     "triangles": 1752,
+     "unity_name": "enm_Raiders_4SH_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "Neck",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine1",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Fur",
+       "triangles": 1620
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 48
+      },
+      {
+       "material": "StrapRed",
+       "triangles": 84
+      }
+     ]
+    },
+    "Raiders_4SH_gun": {
+     "file": "meshes/raiders_4sh_gun.mesh",
+     "float": "f4",
+     "vertices": 216,
+     "triangles": 124,
+     "unity_name": "EnemyGun_Raiders_4SH",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 124
+      }
+     ]
+    },
+    "Raiders_Shield_body": {
+     "file": "meshes/raiders_shield_body.mesh",
+     "float": "f4",
+     "vertices": 1562,
+     "triangles": 820,
+     "unity_name": "enm_Raiders_Shield_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Teal",
+       "triangles": 732
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 88
+      }
+     ]
+    },
+    "Raiders_Shield_gun": {
+     "file": "meshes/raiders_shield_gun.mesh",
+     "float": "f4",
+     "vertices": 232,
+     "triangles": 128,
+     "unity_name": "EnemyGun_Raiders_Shield",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 128
+      }
+     ]
+    },
+    "Raiders_Shield_shield": {
+     "file": "meshes/raiders_shield_shield.mesh",
+     "float": "f4",
+     "vertices": 948,
+     "triangles": 492,
+     "unity_name": "EnemyShield_Raiders_Shield",
+     "submeshes": [
+      {
+       "material": "role:body",
+       "triangles": 32
+      },
+      {
+       "material": "role:glow",
+       "triangles": 460
+      }
+     ]
+    },
+    "Raiders_Mounted_body": {
+     "file": "meshes/raiders_mounted_body.mesh",
+     "float": "f4",
+     "vertices": 1918,
+     "triangles": 1008,
+     "unity_name": "enm_Raiders_Mounted_geo",
+     "bones": [
+      "Head",
+      "Hips",
+      "LeftArm",
+      "LeftFoot",
+      "LeftForeArm",
+      "LeftHand",
+      "LeftLeg",
+      "LeftShoulder",
+      "LeftUpLeg",
+      "RightArm",
+      "RightFoot",
+      "RightForeArm",
+      "RightHand",
+      "RightLeg",
+      "RightShoulder",
+      "RightUpLeg",
+      "Spine",
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Violet",
+       "triangles": 876
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 36
+      },
+      {
+       "material": "ShieldCyan",
+       "triangles": 96
+      }
+     ]
+    },
+    "Raiders_Mounted_gun": {
+     "file": "meshes/raiders_mounted_gun.mesh",
+     "float": "f4",
+     "vertices": 270,
+     "triangles": 148,
+     "unity_name": "EnemyGun_Raiders_Mounted",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 148
+      }
+     ]
+    },
+    "Raiders_Mounted_mount": {
+     "file": "meshes/raiders_mounted_mount.mesh",
+     "float": "f4",
+     "vertices": 956,
+     "triangles": 452,
+     "unity_name": "enm_Raiders_Mounted_mount_geo",
+     "bones": [
+      "Spine2"
+     ],
+     "submeshes": [
+      {
+       "material": "Violet",
+       "triangles": 312
+      },
+      {
+       "material": "stock:glow",
+       "triangles": 100
+      },
+      {
+       "material": "PlasmaBlue",
+       "triangles": 40
+      }
+     ]
+    },
+    "Raiders_Flyer_body": {
+     "file": "meshes/raiders_flyer_body.mesh",
+     "float": "f4",
+     "vertices": 492,
+     "triangles": 256,
+     "unity_name": "enm_Raiders_Flyer_geo",
+     "bones": [
+      "Head"
+     ],
+     "submeshes": [
+      {
+       "material": "Steel",
+       "triangles": 208
+      },
+      {
+       "material": "PlasmaBlue",
+       "triangles": 48
+      }
+     ]
+    },
+    "Raiders_flash": {
+     "file": "meshes/raiders_flash.mesh",
+     "float": "f4",
+     "vertices": 420,
+     "triangles": 140,
+     "unity_name": "EnemyMuzzleFlashMesh_Raiders",
+     "submeshes": [
+      {
+       "material": "stock:keep",
+       "triangles": 140
+      }
+     ]
+    }
+   },
+   "enemies": [
+    {
+     "slot": "Normal",
+     "base": "robot_1sh",
+     "prefab_name": "Enemy_Raiders_1SH",
+     "ragdoll_name": "Ragdoll_Enemy_Raiders_1SH",
+     "scale": 0.75,
+     "mesh": "Raiders_1SH_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Raiders_1SH_gun"
+     },
+     "death": {
+      "detach": [
+       {
+        "bone": "Spine1",
+        "name": "Raiders_Runt_Tank_Detach",
+        "impulse": [
+         0.0,
+         3.4,
+         -2.6
+        ],
+        "spin": 8.0,
+        "variance": 0.5,
+        "mass": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "slot": "Tough",
+     "base": "robot_2sh",
+     "prefab_name": "Enemy_Raiders_2SH",
+     "ragdoll_name": "Ragdoll_Enemy_Raiders_2SH",
+     "scale": 1.12,
+     "mesh": "Raiders_2SH_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Raiders_2SH_gun"
+     },
+     "death": {
+      "detach": [
+       {
+        "bone": "Head",
+        "name": "Raiders_Champion_Helmet_Detach",
+        "impulse": [
+         0.0,
+         3.4,
+         -1.4
+        ],
+        "spin": 7.0,
+        "variance": 0.5,
+        "mass": 1.5
+       },
+       {
+        "bone": "LeftShoulder",
+        "name": "Raiders_Champion_PlateL_Detach",
+        "impulse": [
+         -2.2,
+         2.4,
+         -0.8
+        ],
+        "spin": 6.0,
+        "variance": 0.5,
+        "mass": 1.2
+       },
+       {
+        "bone": "RightShoulder",
+        "name": "Raiders_Champion_PlateR_Detach",
+        "impulse": [
+         2.2,
+         2.4,
+         -0.8
+        ],
+        "spin": 6.0,
+        "variance": 0.5,
+        "mass": 1.2
+       }
+      ]
+     }
+    },
+    {
+     "slot": "Heavy",
+     "base": "robot_4sh",
+     "prefab_name": "Enemy_Raiders_4SH",
+     "ragdoll_name": "Ragdoll_Enemy_Raiders_4SH",
+     "scale": 1.08,
+     "mesh": "Raiders_4SH_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Raiders_4SH_gun"
+     },
+     "death": {
+      "detach": [
+       {
+        "bone": "Spine1",
+        "name": "Raiders_Bruiser_Strap_Detach",
+        "impulse": [
+         0.8,
+         2.2,
+         2.0
+        ],
+        "spin": 5.0,
+        "variance": 0.5,
+        "mass": 1.0
+       },
+       {
+        "bone": "Neck",
+        "name": "Raiders_Bruiser_Helmet_Detach",
+        "impulse": [
+         0.0,
+         3.0,
+         -1.2
+        ],
+        "spin": 7.0,
+        "variance": 0.5,
+        "mass": 1.0
+       }
+      ],
+      "mass_scale": 1.8
+     }
+    },
+    {
+     "slot": "Shield",
+     "base": "robot_shield",
+     "prefab_name": "Enemy_Raiders_Shield",
+     "ragdoll_name": "Ragdoll_Enemy_Raiders_Shield",
+     "scale": 0.95,
+     "mesh": "Raiders_Shield_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Raiders_Shield_gun"
+     },
+     "shield": "Raiders_Shield_shield",
+     "static_materials": {
+      "body": "Teal",
+      "shield_glow": "ShieldCyan"
+     }
+    },
+    {
+     "slot": "Mounted",
+     "base": "robot_mounted",
+     "prefab_name": "Enemy_Raiders_Mounted",
+     "ragdoll_name": "Ragdoll_Enemy_Raiders_Mounted",
+     "scale": 1.06,
+     "mesh": "Raiders_Mounted_body",
+     "gun": {
+      "mode": "swap",
+      "mesh": "Raiders_Mounted_gun"
+     },
+     "mount": "Raiders_Mounted_mount",
+     "death": {
+      "detach": [
+       {
+        "bone": "Head",
+        "name": "Raiders_Rider_Helmet_Detach",
+        "impulse": [
+         0.0,
+         3.2,
+         -1.4
+        ],
+        "spin": 7.0,
+        "variance": 0.5,
+        "mass": 1.5
+       }
+      ]
+     }
+    },
+    {
+     "slot": "FlyingBomb",
+     "base": "flying_skull",
+     "prefab_name": "Enemy_Raiders_Flyer",
+     "ragdoll_name": "Ragdoll_Enemy_Raiders_Flyer",
+     "mesh": "Raiders_Flyer_body"
+    }
+   ],
+   "shots": {
+    "projectile": {
+     "shape": {
+      "kind": "radial",
+      "scale": 2.0
+     },
+     "mesh_name": "RaidersRound",
+     "prefab_name": "EnemyProjectile_Raiders"
+    },
+    "cheap": {
+     "shape": {
+      "kind": "radial",
+      "scale": 2.0
+     },
+     "mesh_name": "RaidersRoundCheap",
+     "prefab_name": "EnemyProjectileCheap_Raiders"
+    },
+    "flash": {
+     "mesh": "Raiders_flash",
+     "material_name": "MuzzleFlash_Raiders",
+     "prefab_name": "EnemyMuzzleFlash_Raiders",
+     "gradient": [
+      [
+       1.0,
+       1.0,
+       1.0
+      ],
+      [
+       0.6,
+       1.0,
+       0.5
+      ],
+      [
+       0.1,
+       1.0,
+       0.15
+      ]
+     ]
+    },
+    "tint": {
+     "material_name": "EnemyBolt_Raiders",
+     "base": [
+      0.5,
+      1.0,
+      0.35
+     ],
+     "tint": [
+      0.55,
+      1.0,
+      0.4
+     ],
+     "frame": [
+      0.1,
+      0.8,
+      0.12
+     ],
+     "fresnel": [
+      0.95,
+      1.0,
+      0.9
+     ],
+     "emission": [
+      0.55,
+      1.0,
+      0.4
+     ]
+    }
+   }
+  }
+ ]
+}
