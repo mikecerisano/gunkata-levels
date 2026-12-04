@@ -11,7 +11,7 @@
    "path": "clash-sunken-city/",
    "manifest": "clash-sunken-city/manifest.json",
    "title": "Clash - Sunken City",
-   "version": "2.0.0",
+   "version": "2.0.1",
    "description": "Down past a bronze giant into a sunken art-deco city: neon halls, a diving-suit guardian, and a giant rising from the core as the dome gives way.",
    "song": {
     "title": "Clash",
@@ -28,7 +28,7 @@
      "url": "https://www.youtube.com/watch?v=28AEzE2ct0c"
     }
    ],
-   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: the shooting swings with the band, punch runs alternate with bomb barrages in the finale, and it ends on a bomb a beat before the giant arrives.",
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: the shooting swings with the band, punch runs alternate with bomb barrages in the finale, and it ends on a bomb a beat before the giant arrives. 2.0.1: small fixes. Raised enemies stand on the level's own architecture, and a few enemies moved so nothing hides them.",
    "updated": "2026-12-05",
    "tags": [
     "underwater",
@@ -83,9 +83,9 @@
     "Walk_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 377,
-    "model_triangles": 240062,
-    "placed_triangles": 405550,
+    "prop_models": 389,
+    "model_triangles": 249126,
+    "placed_triangles": 412750,
     "ground_triangles": 196,
     "enemies": {
      "Normal": 267
@@ -95,8 +95,8 @@
     }
    },
    "level": "clash-sunken-city/level.gunkata.zip",
-   "level_sha256": "9150b3caeb213035173d310b0c5b0c832af26ba18ce28b0d21477569229773fc",
-   "level_bytes": 3438712,
+   "level_sha256": "7263cb51d1e79c05a49f773ccda7e27cd7045c4231e47f15f066502ecc6caae1",
+   "level_bytes": 3568670,
    "cover": "clash-sunken-city/cover.png",
    "poster": "clash-sunken-city/poster.jpg",
    "previews": [
@@ -235,7 +235,7 @@
    "path": "duel-of-the-fates-fall-to-darkness/",
    "manifest": "duel-of-the-fates-fall-to-darkness/manifest.json",
    "title": "Duel of the Fates - Fall to Darkness",
-   "version": "2.0.0",
+   "version": "2.0.1",
    "description": "A reactor of laser gates, a city under the sea, a works over rivers of lava, and the helmet at the end. To play it in Jedi mode: turn on Brawler, pick the Laser Sword, and turn on Deflector.",
    "song": {
     "title": "Duel Of The Fates",
@@ -260,7 +260,7 @@
      "url": "https://www.youtube.com/watch?v=I5vxm4GE3mw"
     }
    ],
-   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: each duel has its own rhythm taken from the drums, the choir sections are held leans with a droid inside them, and droids stand waiting on the tiers.",
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: each duel has its own rhythm taken from the drums, the choir sections are held leans with a droid inside them, and droids stand waiting on the tiers. 2.0.1: small fixes. Raised enemies stand on the level's own architecture, and a few enemies moved so nothing hides them.",
    "updated": "2026-12-05",
    "tags": [
     "sci-fi",
@@ -307,9 +307,9 @@
     "Walk_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 229,
-    "model_triangles": 90776,
-    "placed_triangles": 298138,
+    "prop_models": 230,
+    "model_triangles": 90936,
+    "placed_triangles": 297710,
     "ground_triangles": 172,
     "enemies": {
      "Normal": 247
@@ -319,8 +319,8 @@
     }
    },
    "level": "duel-of-the-fates-fall-to-darkness/level.gunkata.zip",
-   "level_sha256": "0877a727d897e9ae90d568fd2e7ba06f7bd0ab10276ce32da1f30501088eb0a2",
-   "level_bytes": 1219135,
+   "level_sha256": "aaf64ba8248ed060c9a7333bf0421803c66eeb9b38e66a0a749e49a2728a3cba",
+   "level_bytes": 1220526,
    "cover": "duel-of-the-fates-fall-to-darkness/cover.png",
    "poster": "duel-of-the-fates-fall-to-darkness/poster.jpg",
    "previews": [
@@ -457,7 +457,7 @@
    "path": "genesis-hotel-after-hours/",
    "manifest": "genesis-hotel-after-hours/manifest.json",
    "title": "Genesis - Hotel After Hours",
-   "version": "3.0.0",
+   "version": "3.0.1",
    "description": "Cross the ballroom and fight through the service corridors to the getaway car.",
    "song": {
     "title": "Genesis",
@@ -482,7 +482,7 @@
      "url": "https://www.youtube.com/watch?v=y6iHYTjEyKU"
     }
    ],
-   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: shots follow the funk bass, punches land on the drummer's fills in short runs, and the lobby opens with guards standing on the balconies.",
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: shots follow the funk bass, punches land on the drummer's fills in short runs, and the lobby opens with guards standing on the balconies. 3.0.1: small fixes. Raised enemies stand on the level's own architecture, and a few enemies moved so nothing hides them.",
    "updated": "2026-12-05",
    "tags": [
     "hotel",
@@ -527,9 +527,9 @@
     "Walk_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 153,
-    "model_triangles": 34194,
-    "placed_triangles": 173608,
+    "prop_models": 152,
+    "model_triangles": 34206,
+    "placed_triangles": 173680,
     "ground_triangles": 392,
     "enemies": {
      "Normal": 279
@@ -539,8 +539,8 @@
     }
    },
    "level": "genesis-hotel-after-hours/level.gunkata.zip",
-   "level_sha256": "98c10de3a7f7893ad68b6cd91698d397da18d87d5e1eb7d8cfec24e25513eeb6",
-   "level_bytes": 396458,
+   "level_sha256": "c1a8cd8505cb58a9ae919bcb204203596f83cfca0530f5f820f5c414330f6d8c",
+   "level_bytes": 396533,
    "cover": "genesis-hotel-after-hours/cover.png",
    "poster": "genesis-hotel-after-hours/poster.jpg",
    "previews": [
@@ -557,7 +557,7 @@
    "path": "halo-theme-ring-assault/",
    "manifest": "halo-theme-ring-assault/manifest.json",
    "title": "Halo Theme - Ring Assault",
-   "version": "3.0.0",
+   "version": "3.0.1",
    "description": "Under the ring: a beach of wrecked lifeboats, a landing zone, a vault and its bridge of light, and a walker in the snow.",
    "song": {
     "title": "Halo Theme (Drum & Bass Version)",
@@ -574,7 +574,7 @@
      "url": "https://www.youtube.com/watch?v=PtCj1GlyQVY"
     }
    ],
-   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: patient far targets in the chant, the hold-and-swing in the vault, a 25-bar run for the gun, and nobody stands below the floor any more.",
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: patient far targets in the chant, the hold-and-swing in the vault, a 25-bar run for the gun, and nobody stands below the floor any more. 3.0.1: small fixes. Raised enemies stand on the level's own architecture, and a few enemies moved so nothing hides them.",
    "updated": "2026-12-05",
    "tags": [
     "sci-fi",
@@ -621,9 +621,9 @@
     "Stationary_Early"
    ],
    "counts": {
-    "prop_models": 319,
-    "model_triangles": 116330,
-    "placed_triangles": 198214,
+    "prop_models": 320,
+    "model_triangles": 116602,
+    "placed_triangles": 198430,
     "ground_triangles": 200,
     "enemies": {
      "Normal": 282
@@ -633,8 +633,8 @@
     }
    },
    "level": "halo-theme-ring-assault/level.gunkata.zip",
-   "level_sha256": "109289345a4acab7cdff1a448741fd00c5b67aec9d2ee4ca695fe168455c55f4",
-   "level_bytes": 1690262,
+   "level_sha256": "f49f645f3612a8023c825408be585a6142f902963ef38b8c1f1d3d139048198a",
+   "level_bytes": 1692079,
    "cover": "halo-theme-ring-assault/cover.png",
    "poster": "halo-theme-ring-assault/poster.jpg",
    "previews": [
@@ -666,7 +666,7 @@
    "path": "he-s-a-pirate-black-tide/",
    "manifest": "he-s-a-pirate-black-tide/manifest.json",
    "title": "He's A Pirate - Black Tide",
-   "version": "2.0.0",
+   "version": "2.0.1",
    "description": "A port under the guns of a black ship, a cave of cursed gold, a battle at sea, and the beast from the deep.",
    "song": {
     "title": "He's A Pirate",
@@ -691,7 +691,7 @@
      "url": "https://www.youtube.com/watch?v=vGG9CKaCakU"
     }
    ],
-   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: broadsides ripple across the drums, boarders walk up the beach and the deck, the sway leads into one long lean along the tentacles, and the gun runs through the finale.",
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: broadsides ripple across the drums, boarders walk up the beach and the deck, the sway leads into one long lean along the tentacles, and the gun runs through the finale. 2.0.1: small fixes. Raised enemies stand on the level's own architecture, and a few enemies moved so nothing hides them.",
    "updated": "2026-12-05",
    "tags": [
     "pirates",
@@ -738,7 +738,7 @@
    "counts": {
     "prop_models": 384,
     "model_triangles": 253760,
-    "placed_triangles": 392298,
+    "placed_triangles": 392404,
     "ground_triangles": 164,
     "enemies": {
      "Normal": 199
@@ -748,8 +748,8 @@
     }
    },
    "level": "he-s-a-pirate-black-tide/level.gunkata.zip",
-   "level_sha256": "a5a4a14a98ca9fa5696852d4571ca62c13cfed4a868ebe0d74d0463d3cb37418",
-   "level_bytes": 4095016,
+   "level_sha256": "f06eca42948573112abfc8f4205925074190090157252a778c59189cfcb070a1",
+   "level_bytes": 4095042,
    "cover": "he-s-a-pirate-black-tide/cover.png",
    "poster": "he-s-a-pirate-black-tide/poster.jpg",
    "previews": [
@@ -784,7 +784,7 @@
    "path": "main-theme-rebel-run/",
    "manifest": "main-theme-rebel-run/manifest.json",
    "title": "Main Theme - Rebel Run",
-   "version": "2.0.0",
+   "version": "2.0.1",
    "description": "A desert under two suns, trenches on an ice world under a walker, and a hover-bike chase through a forest of giant trees to the bunker.",
    "song": {
     "title": "Main Theme",
@@ -805,7 +805,7 @@
      "url": "https://www.youtube.com/watch?v=ep5i8zGJvyc"
     }
    ],
-   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: the fanfare is the gun's the first time and the trench wall the second, real volleys on the big downbeats, and a sway on the bass in the quiet middle.",
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: the fanfare is the gun's the first time and the trench wall the second, real volleys on the big downbeats, and a sway on the bass in the quiet middle. 2.0.1: small fixes. Raised enemies stand on the level's own architecture, and a few enemies moved so nothing hides them.",
    "updated": "2026-12-05",
    "tags": [
     "sci-fi",
@@ -860,9 +860,9 @@
     "Stationary_Early"
    ],
    "counts": {
-    "prop_models": 182,
-    "model_triangles": 96938,
-    "placed_triangles": 187020,
+    "prop_models": 183,
+    "model_triangles": 97614,
+    "placed_triangles": 184410,
     "ground_triangles": 172,
     "enemies": {
      "Normal": 198
@@ -872,8 +872,8 @@
     }
    },
    "level": "main-theme-rebel-run/level.gunkata.zip",
-   "level_sha256": "1e69baee01c25ef47e00d9d49605e344b32de704a67994cdfa01eb5a09ad26e3",
-   "level_bytes": 1420992,
+   "level_sha256": "655aafaa868379350e11f691422ec975ae1303b11438505d59f32f52b8f7317f",
+   "level_bytes": 1428823,
    "cover": "main-theme-rebel-run/cover.png",
    "poster": "main-theme-rebel-run/poster.jpg",
    "previews": [
@@ -917,7 +917,7 @@
    "path": "mona-lisa-overdrive-system-failure/",
    "manifest": "mona-lisa-overdrive-system-failure/manifest.json",
    "title": "Mona Lisa Overdrive - System Failure",
-   "version": "2.0.0",
+   "version": "2.0.1",
    "description": "A government lobby, a rooftop among night towers, and a freeway chase on a trailer deck, until the world dissolves into falling code.",
    "song": {
     "title": "Mona Lisa Overdrive",
@@ -942,7 +942,7 @@
      "url": "https://www.youtube.com/watch?v=2TexAPm6i8I"
     }
    ],
-   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: a sway to the synth in the intro, footwork in the lift shaft, the freeway as a long shooting run with agents landing on car roofs, and a new ending.",
+   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: a sway to the synth in the intro, footwork in the lift shaft, the freeway as a long shooting run with agents landing on car roofs, and a new ending. 2.0.1: small fixes. Raised enemies stand on the level's own architecture, and a few enemies moved so nothing hides them.",
    "updated": "2026-12-05",
    "tags": [
     "action",
@@ -996,9 +996,9 @@
     "Walk_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 298,
-    "model_triangles": 230800,
-    "placed_triangles": 496376,
+    "prop_models": 300,
+    "model_triangles": 231162,
+    "placed_triangles": 496618,
     "ground_triangles": 208,
     "enemies": {
      "Normal": 277
@@ -1008,8 +1008,8 @@
     }
    },
    "level": "mona-lisa-overdrive-system-failure/level.gunkata.zip",
-   "level_sha256": "ddae8792b21f4f5b50c55bd5692bd64cf815daea052ac80427a4d511bcf006e2",
-   "level_bytes": 2696837,
+   "level_sha256": "7a45465115cbae5b51064275c47ece5f40c6e8e328bfad648ae18a1895503f91",
+   "level_bytes": 2698488,
    "cover": "mona-lisa-overdrive-system-failure/cover.png",
    "poster": "mona-lisa-overdrive-system-failure/poster.jpg",
    "previews": [

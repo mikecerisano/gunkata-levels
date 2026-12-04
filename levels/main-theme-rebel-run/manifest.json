@@ -2,8 +2,8 @@
  "format": 4,
  "slug": "main-theme-rebel-run",
  "title": "Main Theme - Rebel Run",
- "version": "2.0.0",
- "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: the fanfare is the gun's the first time and the trench wall the second, real volleys on the big downbeats, and a sway on the bass in the quiet middle.",
+ "version": "2.0.1",
+ "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: the fanfare is the gun's the first time and the trench wall the second, real volleys on the big downbeats, and a sway on the bass in the quiet middle. 2.0.1: small fixes. Raised enemies stand on the level's own architecture, and a few enemies moved so nothing hides them.",
  "updated": "2026-12-05",
  "description": "A desert under two suns, trenches on an ice world under a walker, and a hover-bike chase through a forest of giant trees to the bunker.",
  "song": {
@@ -109,9 +109,9 @@
   "Stationary_Early"
  ],
  "counts": {
-  "prop_models": 182,
-  "model_triangles": 96938,
-  "placed_triangles": 187020,
+  "prop_models": 183,
+  "model_triangles": 97614,
+  "placed_triangles": 184410,
   "ground_triangles": 172,
   "enemies": {
    "Normal": 198
@@ -122,8 +122,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "1e69baee01c25ef47e00d9d49605e344b32de704a67994cdfa01eb5a09ad26e3",
-  "level_bytes": 1420992,
+  "level_sha256": "655aafaa868379350e11f691422ec975ae1303b11438505d59f32f52b8f7317f",
+  "level_bytes": 1428823,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",

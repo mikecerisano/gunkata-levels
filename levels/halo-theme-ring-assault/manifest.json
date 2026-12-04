@@ -2,8 +2,8 @@
  "format": 4,
  "slug": "halo-theme-ring-assault",
  "title": "Halo Theme - Ring Assault",
- "version": "3.0.0",
- "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: patient far targets in the chant, the hold-and-swing in the vault, a 25-bar run for the gun, and nobody stands below the floor any more.",
+ "version": "3.0.1",
+ "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: patient far targets in the chant, the hold-and-swing in the vault, a 25-bar run for the gun, and nobody stands below the floor any more. 3.0.1: small fixes. Raised enemies stand on the level's own architecture, and a few enemies moved so nothing hides them.",
  "updated": "2026-12-05",
  "description": "Under the ring: a beach of wrecked lifeboats, a landing zone, a vault and its bridge of light, and a walker in the snow.",
  "song": {
@@ -97,9 +97,9 @@
   "Stationary_Early"
  ],
  "counts": {
-  "prop_models": 319,
-  "model_triangles": 116330,
-  "placed_triangles": 198214,
+  "prop_models": 320,
+  "model_triangles": 116602,
+  "placed_triangles": 198430,
   "ground_triangles": 200,
   "enemies": {
    "Normal": 282
@@ -110,8 +110,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "109289345a4acab7cdff1a448741fd00c5b67aec9d2ee4ca695fe168455c55f4",
-  "level_bytes": 1690262,
+  "level_sha256": "f49f645f3612a8023c825408be585a6142f902963ef38b8c1f1d3d139048198a",
+  "level_bytes": 1692079,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",

@@ -2,8 +2,8 @@
  "format": 4,
  "slug": "clash-sunken-city",
  "title": "Clash - Sunken City",
- "version": "2.0.0",
- "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: the shooting swings with the band, punch runs alternate with bomb barrages in the finale, and it ends on a bomb a beat before the giant arrives.",
+ "version": "2.0.1",
+ "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: the shooting swings with the band, punch runs alternate with bomb barrages in the finale, and it ends on a bomb a beat before the giant arrives. 2.0.1: small fixes. Raised enemies stand on the level's own architecture, and a few enemies moved so nothing hides them.",
  "updated": "2026-12-05",
  "description": "Down past a bronze giant into a sunken art-deco city: neon halls, a diving-suit guardian, and a giant rising from the core as the dome gives way.",
  "song": {
@@ -105,9 +105,9 @@
   "Walk_Shoot_Stop"
  ],
  "counts": {
-  "prop_models": 377,
-  "model_triangles": 240062,
-  "placed_triangles": 405550,
+  "prop_models": 389,
+  "model_triangles": 249126,
+  "placed_triangles": 412750,
   "ground_triangles": 196,
   "enemies": {
    "Normal": 267
@@ -118,8 +118,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "9150b3caeb213035173d310b0c5b0c832af26ba18ce28b0d21477569229773fc",
-  "level_bytes": 3438712,
+  "level_sha256": "7263cb51d1e79c05a49f773ccda7e27cd7045c4231e47f15f066502ecc6caae1",
+  "level_bytes": 3568670,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",

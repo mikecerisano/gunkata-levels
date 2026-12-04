@@ -2,8 +2,8 @@
  "format": 4,
  "slug": "he-s-a-pirate-black-tide",
  "title": "He's A Pirate - Black Tide",
- "version": "2.0.0",
- "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: broadsides ripple across the drums, boarders walk up the beach and the deck, the sway leads into one long lean along the tentacles, and the gun runs through the finale.",
+ "version": "2.0.1",
+ "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: broadsides ripple across the drums, boarders walk up the beach and the deck, the sway leads into one long lean along the tentacles, and the gun runs through the finale. 2.0.1: small fixes. Raised enemies stand on the level's own architecture, and a few enemies moved so nothing hides them.",
  "updated": "2026-12-05",
  "description": "A port under the guns of a black ship, a cave of cursed gold, a battle at sea, and the beast from the deep.",
  "song": {
@@ -105,7 +105,7 @@
  "counts": {
   "prop_models": 384,
   "model_triangles": 253760,
-  "placed_triangles": 392298,
+  "placed_triangles": 392404,
   "ground_triangles": 164,
   "enemies": {
    "Normal": 199
@@ -116,8 +116,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "a5a4a14a98ca9fa5696852d4571ca62c13cfed4a868ebe0d74d0463d3cb37418",
-  "level_bytes": 4095016,
+  "level_sha256": "f06eca42948573112abfc8f4205925074190090157252a778c59189cfcb070a1",
+  "level_bytes": 4095042,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",

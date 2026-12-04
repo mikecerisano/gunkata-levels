@@ -2,8 +2,8 @@
  "format": 4,
  "slug": "mona-lisa-overdrive-system-failure",
  "title": "Mona Lisa Overdrive - System Failure",
- "version": "2.0.0",
- "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: a sway to the synth in the intro, footwork in the lift shaft, the freeway as a long shooting run with agents landing on car roofs, and a new ending.",
+ "version": "2.0.1",
+ "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: a sway to the synth in the intro, footwork in the lift shaft, the freeway as a long shooting run with agents landing on car roofs, and a new ending. 2.0.1: small fixes. Raised enemies stand on the level's own architecture, and a few enemies moved so nothing hides them.",
  "updated": "2026-12-05",
  "description": "A government lobby, a rooftop among night towers, and a freeway chase on a trailer deck, until the world dissolves into falling code.",
  "song": {
@@ -112,9 +112,9 @@
   "Walk_Shoot_Stop"
  ],
  "counts": {
-  "prop_models": 298,
-  "model_triangles": 230800,
-  "placed_triangles": 496376,
+  "prop_models": 300,
+  "model_triangles": 231162,
+  "placed_triangles": 496618,
   "ground_triangles": 208,
   "enemies": {
    "Normal": 277
@@ -125,8 +125,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "ddae8792b21f4f5b50c55bd5692bd64cf815daea052ac80427a4d511bcf006e2",
-  "level_bytes": 2696837,
+  "level_sha256": "7a45465115cbae5b51064275c47ece5f40c6e8e328bfad648ae18a1895503f91",
+  "level_bytes": 2698488,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",

@@ -2,8 +2,8 @@
  "format": 3,
  "slug": "genesis-hotel-after-hours",
  "title": "Genesis - Hotel After Hours",
- "version": "3.0.0",
- "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: shots follow the funk bass, punches land on the drummer's fills in short runs, and the lobby opens with guards standing on the balconies.",
+ "version": "3.0.1",
+ "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: shots follow the funk bass, punches land on the drummer's fills in short runs, and the lobby opens with guards standing on the balconies. 3.0.1: small fixes. Raised enemies stand on the level's own architecture, and a few enemies moved so nothing hides them.",
  "updated": "2026-12-05",
  "description": "Cross the ballroom and fight through the service corridors to the getaway car.",
  "song": {
@@ -103,9 +103,9 @@
   "Walk_Shoot_Stop"
  ],
  "counts": {
-  "prop_models": 153,
-  "model_triangles": 34194,
-  "placed_triangles": 173608,
+  "prop_models": 152,
+  "model_triangles": 34206,
+  "placed_triangles": 173680,
   "ground_triangles": 392,
   "enemies": {
    "Normal": 279
@@ -116,8 +116,8 @@
  },
  "files": {
   "level": "level.gunkata.zip",
-  "level_sha256": "98c10de3a7f7893ad68b6cd91698d397da18d87d5e1eb7d8cfec24e25513eeb6",
-  "level_bytes": 396458,
+  "level_sha256": "c1a8cd8505cb58a9ae919bcb204203596f83cfca0530f5f820f5c414330f6d8c",
+  "level_bytes": 396533,
   "cover": "cover.png",
   "previews": [
    "preview-1.png",
