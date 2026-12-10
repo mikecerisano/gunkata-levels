@@ -557,7 +557,7 @@
    "path": "halo-theme-ring-assault/",
    "manifest": "halo-theme-ring-assault/manifest.json",
    "title": "Halo Theme - Ring Assault",
-   "version": "3.0.1",
+   "version": "4.0.0",
    "description": "Under the ring: a beach of wrecked lifeboats, a landing zone, a vault and its bridge of light, and a walker in the snow.",
    "song": {
     "title": "Halo Theme (Drum & Bass Version)",
@@ -574,19 +574,20 @@
      "url": "https://www.youtube.com/watch?v=PtCj1GlyQVY"
     }
    ],
-   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: patient far targets in the chant, the hold-and-swing in the vault, a 25-bar run for the gun, and nobody stands below the floor any more. 3.0.1: small fixes. Raised enemies stand on the level's own architecture, and a few enemies moved so nothing hides them.",
-   "updated": "2026-12-05",
+   "release_notes": "4.0.0: a new level on the same song, built place by place. Fourteen places from the shore to the run under the walker; enemies come out of doors and gates, drop from the dropship and fight from a pit below the hall's floor; every horn hit is answered with a punch; gates open before anyone comes through them. It replaces Ring Assault 3: play it again from the start.",
+   "updated": "2026-12-09",
    "tags": [
     "sci-fi",
     "journey",
-    "snow"
+    "snow",
+    "reworked"
    ],
    "added": "2026-11-30",
    "workout": {
-    "squats_per_minute": 4.4,
-    "leans_per_minute": 23.3,
-    "strikes_per_minute": 7.0,
-    "intensity": 39.1
+    "squats_per_minute": 1.8,
+    "leans_per_minute": 12.7,
+    "strikes_per_minute": 10.4,
+    "intensity": 26.7
    },
    "page": "index.html#halo-theme-ring-assault",
    "audio_included": false,
@@ -610,31 +611,30 @@
    },
    "sequences": [
     "__DefaultEnemySequence",
-    "__DefaultEnemySequence_EarlyFire",
+    "__DefaultEnemySequence_NoFire",
     "__DefaultShieldRun",
     "__RobotLand",
     "BeatSpawn_Stationary",
-    "BeatSpawn_Stationary_Early",
-    "BeatSpawn_Stationary_NoFire",
     "Gallop_Forward_BeatShoot",
+    "Run Forward_Shoot",
     "Run_BeatShoot_Stop",
-    "Stationary_Early"
+    "Run_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 320,
-    "model_triangles": 116602,
-    "placed_triangles": 198430,
+    "prop_models": 204,
+    "model_triangles": 84722,
+    "placed_triangles": 175564,
     "ground_triangles": 200,
     "enemies": {
-     "Normal": 282
+     "Normal": 240
     },
     "obstacles": {
-     "Normal": 107
+     "Normal": 60
     }
    },
    "level": "halo-theme-ring-assault/level.gunkata.zip",
-   "level_sha256": "f49f645f3612a8023c825408be585a6142f902963ef38b8c1f1d3d139048198a",
-   "level_bytes": 1692079,
+   "level_sha256": "a79dde3dc52b7e785f16cbddd41473282492e64ee2f494d140f6df8ab0866e7f",
+   "level_bytes": 1136251,
    "cover": "halo-theme-ring-assault/cover.png",
    "poster": "halo-theme-ring-assault/poster.jpg",
    "previews": [
@@ -642,9 +642,9 @@
     "halo-theme-ring-assault/preview-2.png",
     "halo-theme-ring-assault/preview-3.png"
    ],
-   "enemies_per_minute": 73.1,
-   "moves_per_minute": 27.7,
-   "intensity_band": "high",
+   "enemies_per_minute": 62.2,
+   "moves_per_minute": 14.5,
+   "intensity_band": "moderate",
    "packs": [
     {
      "id": "ringassault.raiders",
