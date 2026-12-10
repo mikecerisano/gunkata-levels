@@ -4,8 +4,24 @@
  "repository_url": "https://github.com/GunkataMod/gunkata",
  "tip_url": "",
  "api_base": "",
- "features": {"packs": true},
+ "features": {
+  "packs": true
+ },
  "min_app_version": "0.4.0",
- "motd": "",
- "update_url": ""
+ "motd": "Ring Assault has been rebuilt from the ground up. Open the Library to update it.",
+ "update_url": "",
+ "notes": {
+  "id": "2026-12-ring-assault-4",
+  "title": "Ring Assault, rebuilt from the ground up",
+  "body": "Ring Assault is a new level on the same song, built place by place: fourteen places from the shore to the run under the walker, enemies that come out of doors and gates, a pit below the hall's floor, and a punch on every horn hit.\nOpen it and press Update: the new version replaces the old one on your headset or in Steam. If you had the old version, updating does not rebuild your game file.",
+  "levels": [
+   "halo-theme-ring-assault"
+  ]
+ },
+ "featured": {
+  "label": "Reworked",
+  "levels": [
+   "halo-theme-ring-assault"
+  ]
+ }
 }
