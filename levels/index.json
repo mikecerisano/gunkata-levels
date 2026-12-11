@@ -137,8 +137,8 @@
    "path": "derezzed-grid-pursuit/",
    "manifest": "derezzed-grid-pursuit/manifest.json",
    "title": "Derezzed - Grid Pursuit",
-   "version": "3.0.0",
-   "description": "Race rival light cycles and outrun the fall of the city's relay carrier.",
+   "version": "4.0.0",
+   "description": "A ground-level chase across the grid, from the launch deck to the arcade, set move by move on the music.",
    "song": {
     "title": "Derezzed",
     "artist": "Daft Punk"
@@ -158,18 +158,19 @@
      "url": "https://www.youtube.com/watch?v=M4dUiBfMQVU"
     }
    ],
-   "release_notes": "Rebuilt from the ground up to play more like the built-in levels: enemies now appear on the beat, each section follows one thing in the music and builds, and there are stretches of pure shooting between the body work. New here: enemies arrive in pods of light on the bass, the drop is a five-enemy volley, and the level ends on a lean round the falling deck plate.",
-   "updated": "2026-12-05",
+   "release_notes": "4.0.0: a new level on the same song, a ground-level chase from the launch deck to the arcade. Every move is set on the song's stresses as a player tapped them: the riff is answered by guards and light cycles, flyers set down on the drops, posts and gates arrive in plain view, and the ending braids punches, shots and dodges. It replaces Grid Pursuit 3: play it again from the start.",
+   "updated": "2026-12-11",
    "tags": [
     "neon-grid",
-    "chase"
+    "chase",
+    "reworked"
    ],
    "added": "2026-11-29",
    "workout": {
-    "squats_per_minute": 10.3,
-    "leans_per_minute": 17.1,
-    "strikes_per_minute": 7.4,
-    "intensity": 45.1
+    "squats_per_minute": 9.1,
+    "leans_per_minute": 24.6,
+    "strikes_per_minute": 25.1,
+    "intensity": 67.9
    },
    "page": "index.html#derezzed-grid-pursuit",
    "audio_included": false,
@@ -193,32 +194,29 @@
    },
    "sequences": [
     "__DefaultEnemySequence",
+    "__DefaultEnemySequence_NoFire",
     "__DefaultShieldRun",
     "__RobotLand",
-    "BeatSpawn_Run_Shoot_Stop",
     "BeatSpawn_Stationary",
-    "BeatSpawn_Stationary_Early",
-    "BeatSpawn_Stationary_NoFire",
-    "Gallop_Forward_BeatShoot",
-    "Run_Shoot_Stop",
-    "Stationary_Early",
-    "Walk_Shoot_Stop"
+    "Run Forward_Shoot",
+    "Run_BeatShoot_Stop",
+    "Run_Shoot_Stop"
    ],
    "counts": {
-    "prop_models": 154,
-    "model_triangles": 30964,
-    "placed_triangles": 49936,
-    "ground_triangles": 96,
+    "prop_models": 204,
+    "model_triangles": 67732,
+    "placed_triangles": 92460,
+    "ground_triangles": 108,
     "enemies": {
-     "Normal": 122
+     "Normal": 135
     },
     "obstacles": {
-     "Normal": 56
+     "Normal": 59
     }
    },
    "level": "derezzed-grid-pursuit/level.gunkata.zip",
-   "level_sha256": "d4f95e05421a0424d6861d0edcc549a04d53aca7e20c1b8d490d6f1011c61b9f",
-   "level_bytes": 377221,
+   "level_sha256": "05716ee2047e1732c136bdcd592e6c02256aa6a49ee9ad7d45a05952f9cff144",
+   "level_bytes": 795063,
    "cover": "derezzed-grid-pursuit/cover.png",
    "poster": "derezzed-grid-pursuit/poster.jpg",
    "previews": [
@@ -226,8 +224,8 @@
     "derezzed-grid-pursuit/preview-2.png",
     "derezzed-grid-pursuit/preview-3.png"
    ],
-   "enemies_per_minute": 69.7,
-   "moves_per_minute": 27.4,
+   "enemies_per_minute": 77.1,
+   "moves_per_minute": 33.7,
    "intensity_band": "high"
   },
   {
