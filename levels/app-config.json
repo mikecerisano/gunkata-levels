@@ -1,27 +1,28 @@
 {
- "schema": 1,
- "index_url": "https://gunkatamod.github.io/gunkata-levels/index.json",
- "repository_url": "https://github.com/GunkataMod/gunkata",
- "tip_url": "",
- "api_base": "",
- "features": {
-  "packs": true
- },
- "min_app_version": "0.4.0",
- "motd": "Ring Assault has been rebuilt from the ground up. Open the Library to update it.",
- "update_url": "",
- "notes": {
-  "id": "2026-12-ring-assault-4",
-  "title": "Ring Assault, rebuilt from the ground up",
-  "body": "Ring Assault is a new level on the same song, built place by place: fourteen places from the shore to the run under the walker, enemies that come out of doors and gates, a pit below the hall's floor, and a punch on every horn hit.\nOpen it and press Update: the new version replaces the old one on your headset or in Steam. If you had the old version, updating does not rebuild your game file.",
-  "levels": [
-   "halo-theme-ring-assault"
-  ]
- },
- "featured": {
-  "label": "Reworked",
-  "levels": [
-   "halo-theme-ring-assault"
-  ]
- }
+  "schema": 1,
+  "index_url": "https://gunkatamod.github.io/gunkata-levels/index.json",
+  "repository_url": "https://github.com/GunkataMod/gunkata",
+  "tip_url": "",
+  "api_base": "",
+  "features": {
+    "packs": true
+  },
+  "min_app_version": "0.4.0",
+  "motd": "Derezzed has been rebuilt from the ground up. Open the Library to update it.",
+  "update_url": "",
+  "notes": {
+    "id": "2026-12-derezzed-4",
+    "title": "Derezzed, rebuilt as a chase",
+    "body": "Grid Pursuit is a new level on the same song: a ground-level chase across the grid from the launch deck to the arcade, set move by move on the music. Light cycles ride by on the riff, flyers set down on the drops, and the ending braids punches, shots and dodges.\nOpen it and press Update: the new version replaces the old one on your headset or in Steam. It uses no new enemy pack, so updating does not rebuild your game file.\nMaking your own levels? The Gunkata repository now has a page for tapping out a song and a search over the levels in your own copy of the game (Quest or Steam) for moves to borrow. See its guide.",
+    "levels": [
+      "derezzed-grid-pursuit"
+    ]
+  },
+  "featured": {
+    "label": "Reworked",
+    "levels": [
+      "derezzed-grid-pursuit",
+      "halo-theme-ring-assault"
+    ]
+  }
 }
